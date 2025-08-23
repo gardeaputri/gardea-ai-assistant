@@ -21,7 +21,7 @@ export function LanguageSelector() {
         value={language}
         onValueChange={(value) => setLanguage(value as Language)}
       >
-        <SelectTrigger className="w-10 h-10 md:w-12 md:h-12 p-0 flex items-center justify-center bg-card border rounded-full">
+        <SelectTrigger className="w-10 h-10 md:w-12 md:h-12 p-0 flex items-center justify-center bg-card rounded-full border-0">
           <Languages className="h-5 w-5 md:h-6 md:w-6 text-primary" />
         </SelectTrigger>
         <SelectContent className="bg-popover backdrop-blur-md">
