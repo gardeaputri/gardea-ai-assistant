@@ -4,7 +4,7 @@
 import { cn } from "@/lib/utils";
 import type { Message } from "@/types";
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
-import { Heart } from "lucide-react";
+import { Heart, User } from "lucide-react";
 
 export function ChatMessage({ message }: { message: Message }) {
   const isBot = message.sender === "bot" || message.sender === "options";
@@ -39,8 +39,9 @@ export function ChatMessage({ message }: { message: Message }) {
       </div>
        {!isBot && (
         <Avatar className="h-8 w-8 border-2 border-primary/50">
-          <AvatarImage src="https://placehold.co/40x40/fce4ec/880e4f.png" alt="User" data-ai-hint="user avatar" />
-          <AvatarFallback>U</AvatarFallback>
+          <AvatarFallback className="bg-muted text-muted-foreground">
+            <User size={18} />
+          </AvatarFallback>
         </Avatar>
       )}
     </div>
