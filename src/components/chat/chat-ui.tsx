@@ -1,3 +1,4 @@
+
 "use client";
 
 import type { FormEvent } from "react";
@@ -7,10 +8,9 @@ import type { Message, Project } from "@/types";
 import { ChatMessage } from "./chat-message";
 import { Input } from "@/components/ui/input";
 import { Button } from "@/components/ui/button";
-import { Send, LoaderCircle, Sparkles } from "lucide-react";
+import { Send, LoaderCircle } from "lucide-react";
 import { ScrollArea } from "@/components/ui/scroll-area";
 import { answerGeneralQuestion } from "@/ai/flows/answer-general-questions";
-import { LanguageSelector } from "@/components/language-selector";
 import Image from "next/image";
 import { Card, CardContent, CardHeader, CardTitle } from "../ui/card";
 
@@ -122,7 +122,6 @@ export function ChatUI() {
 
   return (
     <div className="relative w-full h-screen max-w-4xl mx-auto flex flex-col p-4 md:p-6 bg-background/80 backdrop-blur-sm border border-primary/10 rounded-2xl shadow-2xl shadow-primary/10">
-      <LanguageSelector />
        
       <ScrollArea className="flex-grow w-full rounded-lg border border-primary/10 bg-white/50 p-4" ref={scrollAreaRef}>
         <div className="px-4">

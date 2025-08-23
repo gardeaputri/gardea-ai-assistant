@@ -6,6 +6,7 @@ import { Avatar, AvatarFallback } from "@/components/ui/avatar";
 import { Button } from "@/components/ui/button";
 import { Heart } from "lucide-react";
 import { useLanguage } from "@/hooks/use-language";
+import { LanguageSelector } from "@/components/language-selector";
 
 export default function Home() {
   const { t } = useLanguage();
@@ -17,7 +18,8 @@ export default function Home() {
   };
 
   return (
-    <main className="flex min-h-screen flex-col items-center bg-background p-4 space-y-4">
+    <main className="relative flex min-h-screen flex-col items-center bg-background p-4 space-y-4">
+      <LanguageSelector />
       {/* Header Section */}
       <div className="flex flex-col items-center text-center">
         <Avatar className="h-24 w-24 mb-4 border-4 border-primary/50 shadow-lg shadow-primary/20">
