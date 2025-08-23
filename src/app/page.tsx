@@ -55,6 +55,9 @@ export default function Home() {
             <Heart size={48} />
           </AvatarFallback>
         </Avatar>
+        <h1 className="text-3xl font-headline font-bold text-foreground mb-4">
+            Gardea AI Assistant
+        </h1>
         
         {/* Menu Section */}
         <div className="flex flex-wrap justify-center gap-4 mb-4">
