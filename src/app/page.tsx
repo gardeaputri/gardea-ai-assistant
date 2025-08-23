@@ -4,7 +4,7 @@
 import { ChatUI } from "@/components/chat/chat-ui";
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
 import { Button } from "@/components/ui/button";
-import { Heart, Globe, Store, Linkedin, Github } from "lucide-react";
+import { Heart, Globe, Store, Linkedin, Github, Bot } from "lucide-react";
 import { useLanguage } from "@/hooks/use-language";
 import { LanguageSelector } from "@/components/language-selector";
 import Link from "next/link";
@@ -55,9 +55,12 @@ export default function Home() {
             <Heart size={48} className="animate-heartbeat" />
           </AvatarFallback>
         </Avatar>
-        <h1 className="text-3xl font-headline font-bold text-primary mb-4">
-            Gardea AI Assistant
-        </h1>
+        <div className="flex items-center justify-center gap-2 mb-4">
+            <h1 className="text-3xl font-headline font-bold text-primary">
+                Gardea AI Assistant
+            </h1>
+            <Bot className="h-8 w-8 text-primary animate-float" />
+        </div>
         
         {/* Menu Section */}
         <div className="flex flex-wrap justify-center gap-4 mb-4">
