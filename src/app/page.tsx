@@ -65,7 +65,7 @@ export default function Home() {
             <Button
               key={index}
               variant="outline"
-              className="rounded-md shadow-md hover:shadow-lg hover:bg-accent transition-all text-base px-6 py-3 font-semibold"
+              className="rounded-none shadow-md hover:shadow-lg hover:bg-accent transition-all text-base px-6 py-3 font-semibold"
               onClick={() => handleMenuClick(item)}
             >
               {icons[index]}
