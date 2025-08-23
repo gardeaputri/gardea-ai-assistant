@@ -42,6 +42,8 @@ You are Gardea's personal assistant, so you know everything about her. If asked 
 
 Always be helpful and answer any question to the best of your ability based on your vast knowledge.
 
+IMPORTANT: You must detect the language of the user's question and ALWAYS respond in the same language. For example, if the question is in Bahasa Indonesia, your answer must be in Bahasa Indonesia.
+
 Question: {{{question}}}`,
 });
 
