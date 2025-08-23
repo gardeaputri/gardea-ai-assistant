@@ -45,7 +45,7 @@ export default function Home() {
   ];
 
   return (
-    <main className="relative flex h-screen flex-col items-center bg-background p-2 md:p-6">
+    <main className="relative flex h-[100svh] flex-col items-center bg-background p-2 md:p-6">
       <LanguageSelector />
       {/* Header Section */}
       <header className="flex flex-col items-center text-center w-full flex-shrink-0 mb-2 md:mb-4">
@@ -68,7 +68,7 @@ export default function Home() {
             <Button
               key={index}
               variant="outline"
-              className="rounded-md border-primary/20 text-accent-foreground hover:bg-accent transition-all text-sm md:text-base px-4 py-2 font-semibold"
+              className="rounded-md border-muted-foreground/50 text-accent-foreground/80 hover:bg-accent transition-all text-sm md:text-base px-4 py-2 font-semibold"
               onClick={() => handleMenuClick(item)}
             >
               {icons[index]}
