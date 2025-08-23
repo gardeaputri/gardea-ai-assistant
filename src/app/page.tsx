@@ -55,7 +55,7 @@ export default function Home() {
             <Heart size={48} />
           </AvatarFallback>
         </Avatar>
-        <h1 className="text-3xl font-headline font-bold text-foreground mb-4">
+        <h1 className="text-3xl font-headline font-bold text-primary mb-4">
             Gardea AI Assistant
         </h1>
         
