@@ -135,17 +135,19 @@ export function ChatUI() {
           )}
 
           {showOptions && (
-             <div className="flex flex-col items-start gap-2 my-4 animate-in fade-in-50 duration-500">
-               {options.map((option: string, index: number) => (
-                  <div
-                    key={option}
-                    onClick={() => handleOptionClick(option)}
-                    className="animate-in fade-in slide-in-from-bottom-2 cursor-pointer rounded-xl p-3 text-sm font-body border shadow-md bg-secondary/80 border-primary/20 rounded-bl-none text-foreground hover:bg-primary/10 transition-all"
-                    style={{ animationDelay: `${150 * index}ms`, animationFillMode: 'backwards' }}
-                  >
-                    {option}
-                  </div>
-               ))}
+             <div className="flex items-start gap-3 my-4">
+                <div className="flex flex-col items-start gap-2">
+                    {options.map((option: string, index: number) => (
+                    <div
+                        key={option}
+                        onClick={() => handleOptionClick(option)}
+                        className="animate-in fade-in slide-in-from-bottom-2 cursor-pointer rounded-xl p-3 text-sm font-body border shadow-md bg-secondary/80 border-primary/20 rounded-bl-none text-foreground hover:bg-primary/10 transition-all"
+                        style={{ animationDelay: `${150 * index}ms`, animationFillMode: 'backwards' }}
+                    >
+                        {option}
+                    </div>
+                    ))}
+                </div>
              </div>
           )}
 
