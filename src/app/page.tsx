@@ -4,7 +4,7 @@
 import { ChatUI } from "@/components/chat/chat-ui";
 import { Avatar, AvatarFallback } from "@/components/ui/avatar";
 import { Button } from "@/components/ui/button";
-import { Heart } from "lucide-react";
+import { Heart, Sparkles, Store } from "lucide-react";
 import { useLanguage } from "@/hooks/use-language";
 import { LanguageSelector } from "@/components/language-selector";
 
@@ -18,8 +18,11 @@ export default function Home() {
   };
 
   const menuItems = t("menu") || [];
-  const row1 = menuItems.slice(0, 3);
-  const row2 = menuItems.slice(3, 6);
+
+  const icons = [
+    <Sparkles key="portfolio" className="mr-2" />,
+    <Store key="store" className="mr-2" />,
+  ];
 
   return (
     <main className="relative flex min-h-screen flex-col items-center bg-background p-4 space-y-4">
@@ -35,31 +38,18 @@ export default function Home() {
           Gardea AI Assistant
         </h1>
         {/* Menu Section */}
-        <div className="flex flex-col items-center gap-2 mb-4">
-          <div className="flex flex-wrap justify-center gap-2">
-            {row1.map((item: string, index: number) => (
-              <Button
-                key={index}
-                variant="outline"
-                className="rounded-full shadow-md hover:shadow-lg hover:bg-primary/10 transition-all text-sm px-4 py-2"
-                onClick={() => handleMenuClick(item)}
-              >
-                {item}
-              </Button>
-            ))}
-          </div>
-          <div className="flex flex-wrap justify-center gap-2">
-            {row2.map((item: string, index: number) => (
-              <Button
-                key={index}
-                variant="outline"
-                className="rounded-full shadow-md hover:shadow-lg hover:bg-primary/10 transition-all text-sm px-4 py-2"
-                onClick={() => handleMenuClick(item)}
-              >
-                {item}
-              </Button>
-            ))}
-          </div>
+        <div className="flex flex-wrap justify-center gap-4 mb-4">
+          {menuItems.map((item: string, index: number) => (
+            <Button
+              key={index}
+              variant="outline"
+              className="rounded-lg shadow-md hover:shadow-lg hover:bg-primary/10 transition-all text-base px-6 py-3 font-semibold"
+              onClick={() => handleMenuClick(item)}
+            >
+              {icons[index]}
+              {item}
+            </Button>
+          ))}
         </div>
       </div>
       
