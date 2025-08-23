@@ -97,7 +97,7 @@ export default function Home() {
         </div>
         {/* Copyright */}
         <p className="text-sm text-muted-foreground mt-4 flex items-center gap-1.5">
-            Made with <Heart className="w-4 h-4 text-primary" /> by gardeaputri
+            Made with <Heart className="w-4 h-4 text-primary" /> by <span className="font-semibold">gardeaputri</span>
         </p>
     </main>
   );
