@@ -13,6 +13,7 @@ import { ScrollArea } from "@/components/ui/scroll-area";
 import { answerGeneralQuestion } from "@/ai/flows/answer-general-questions";
 import Image from "next/image";
 import { Card, CardContent, CardHeader, CardTitle } from "../ui/card";
+import { cn } from "@/lib/utils";
 
 export function ChatUI() {
   const { content, t, language } = useLanguage();
@@ -20,6 +21,8 @@ export function ChatUI() {
   const [input, setInput] = useState("");
   const [isLoading, setIsLoading] = useState(false);
   const scrollAreaRef = useRef<HTMLDivElement>(null);
+  const [showOptions, setShowOptions] = useState(false);
+
 
   useEffect(() => {
     if (content) {
@@ -29,12 +32,10 @@ export function ChatUI() {
           sender: "bot",
           text: t("greeting"),
         },
-        {
-          id: "init-options",
-          sender: "options",
-          text: "",
-        },
       ]);
+      // Start showing options after the greeting
+      const timer = setTimeout(() => setShowOptions(true), 500);
+      return () => clearTimeout(timer);
     }
   }, [content, t, language]);
 
@@ -45,11 +46,12 @@ export function ChatUI() {
         behavior: "smooth",
       });
     }
-  }, [messages]);
+  }, [messages, showOptions]);
 
   const handleOptionClick = (option: string) => {
     const userMessage: Message = { id: Date.now().toString(), sender: "user", text: option };
-    setMessages((prev) => [...prev.slice(0, -1), userMessage]); // Remove options and add user choice
+    setMessages((prev) => [...prev, userMessage]); 
+    setShowOptions(false); // Hide options after one is clicked
     setIsLoading(true);
 
     setTimeout(() => {
@@ -107,6 +109,7 @@ export function ChatUI() {
     setMessages((prev) => [...prev, userMessage]);
     setInput("");
     setIsLoading(true);
+    setShowOptions(false);
 
     try {
       const response = await answerGeneralQuestion({ question: input });
@@ -120,30 +123,32 @@ export function ChatUI() {
     }
   };
 
+  const options = t("options") || [];
+
   return (
-    <div className="relative w-full h-screen max-w-4xl mx-auto flex flex-col p-4 md:p-6 bg-background/80 backdrop-blur-sm border border-primary/10 rounded-2xl shadow-2xl shadow-primary/10">
+    <div className="relative w-full h-full max-w-4xl mx-auto flex flex-col bg-background/80 backdrop-blur-sm border border-primary/10 rounded-2xl shadow-2xl shadow-primary/10">
        
-      <ScrollArea className="flex-grow w-full rounded-lg border border-primary/10 bg-white/50 p-4" ref={scrollAreaRef}>
+      <ScrollArea className="flex-grow w-full rounded-lg border-primary/10 bg-white/50 p-4" ref={scrollAreaRef}>
         <div className="px-4">
-          {messages.map((message, index) =>
-            message.sender === "options" ? (
-              <div key={message.id} className="flex flex-wrap gap-2 justify-center my-4 animate-in fade-in-50 slide-in-from-bottom-4 duration-500">
-                {t("options").map((option: string) => (
-                   <Button
+          {messages.map((message) =>
+             <ChatMessage key={message.id} message={message} />
+          )}
+
+          {showOptions && (
+             <div className="flex flex-col items-start gap-2 my-4 animate-in fade-in-50 duration-500">
+               {options.map((option: string, index: number) => (
+                  <div
                     key={option}
-                    variant="outline"
-                    size="sm"
-                    className="rounded-full shadow-sm hover:shadow-md hover:bg-primary/10 transition-all text-xs"
                     onClick={() => handleOptionClick(option)}
+                    className="animate-in fade-in slide-in-from-bottom-2 cursor-pointer rounded-xl p-3 text-sm font-body border shadow-md bg-secondary/80 border-primary/20 rounded-bl-none text-foreground hover:bg-primary/10 transition-all"
+                    style={{ animationDelay: `${150 * index}ms`, animationFillMode: 'backwards' }}
                   >
                     {option}
-                  </Button>
-                ))}
-              </div>
-            ) : (
-              <ChatMessage key={message.id} message={message} />
-            )
+                  </div>
+               ))}
+             </div>
           )}
+
           {isLoading && !messages.some(m => m.id === 'loading') && (
             <ChatMessage message={{id: 'loading', sender: 'bot', text: (
               <div className="flex items-center gap-2">
@@ -154,7 +159,7 @@ export function ChatUI() {
           )}
         </div>
       </ScrollArea>
-      <form onSubmit={handleSubmit} className="mt-4">
+      <form onSubmit={handleSubmit} className="mt-4 p-4 border-t border-primary/10">
         <div className="relative">
           <Input
             value={input}
