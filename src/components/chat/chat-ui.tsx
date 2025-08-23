@@ -23,31 +23,6 @@ export function ChatUI() {
   const scrollAreaRef = useRef<HTMLDivElement>(null);
   const [showOptions, setShowOptions] = useState(false);
 
-
-  useEffect(() => {
-    if (content) {
-      setMessages([
-        {
-          id: "init-greeting",
-          sender: "bot",
-          text: t("greeting"),
-        },
-      ]);
-      // Start showing options after the greeting
-      const timer = setTimeout(() => setShowOptions(true), 500);
-      return () => clearTimeout(timer);
-    }
-  }, [content, t, language]);
-
-  useEffect(() => {
-    if (scrollAreaRef.current) {
-      scrollAreaRef.current.scrollTo({
-        top: scrollAreaRef.current.scrollHeight,
-        behavior: "smooth",
-      });
-    }
-  }, [messages, showOptions]);
-
   const handleOptionClick = (option: string) => {
     const userMessage: Message = { id: Date.now().toString(), sender: "user", text: option };
     setMessages((prev) => [...prev, userMessage]); 
@@ -100,6 +75,48 @@ export function ChatUI() {
       setIsLoading(false);
     }, 500);
   };
+  
+  const options = t("options") || [];
+
+  useEffect(() => {
+    if (content) {
+      setMessages([
+        {
+          id: "init-greeting",
+          sender: "bot",
+          text: (
+            <div>
+              <p>{t("greeting")}</p>
+              <div className="flex flex-wrap gap-2 mt-4">
+                {options.map((option: string) => (
+                  <Button
+                    key={option}
+                    variant="outline"
+                    size="sm"
+                    className="bg-primary/10 hover:bg-primary/20"
+                    onClick={() => handleOptionClick(option)}
+                  >
+                    {option}
+                  </Button>
+                ))}
+              </div>
+            </div>
+          ),
+        },
+      ]);
+    }
+  }, [content, t, language]);
+
+  useEffect(() => {
+    if (scrollAreaRef.current) {
+      scrollAreaRef.current.scrollTo({
+        top: scrollAreaRef.current.scrollHeight,
+        behavior: "smooth",
+      });
+    }
+  }, [messages]);
+
+
 
   const handleSubmit = async (e: FormEvent) => {
     e.preventDefault();
@@ -109,7 +126,6 @@ export function ChatUI() {
     setMessages((prev) => [...prev, userMessage]);
     setInput("");
     setIsLoading(true);
-    setShowOptions(false);
 
     try {
       const response = await answerGeneralQuestion({ question: input });
@@ -123,8 +139,6 @@ export function ChatUI() {
     }
   };
 
-  const options = t("options") || [];
-
   return (
     <div className="relative w-full h-full max-w-4xl mx-auto flex flex-col bg-background/80 backdrop-blur-sm border border-primary/10 rounded-2xl shadow-2xl shadow-primary/10">
        
@@ -132,23 +146,6 @@ export function ChatUI() {
         <div className="px-4">
           {messages.map((message) =>
              <ChatMessage key={message.id} message={message} />
-          )}
-
-          {showOptions && (
-             <div className="flex items-start gap-3 my-4">
-                <div className="flex flex-col items-start gap-2">
-                    {options.map((option: string, index: number) => (
-                    <div
-                        key={option}
-                        onClick={() => handleOptionClick(option)}
-                        className="animate-in fade-in slide-in-from-bottom-2 cursor-pointer rounded-xl p-3 text-sm font-body border shadow-md bg-secondary/80 border-primary/20 rounded-bl-none text-foreground hover:bg-primary/10 transition-all"
-                        style={{ animationDelay: `${150 * index}ms`, animationFillMode: 'backwards' }}
-                    >
-                        {option}
-                    </div>
-                    ))}
-                </div>
-             </div>
           )}
 
           {isLoading && !messages.some(m => m.id === 'loading') && (
