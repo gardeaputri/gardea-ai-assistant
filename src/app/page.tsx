@@ -40,8 +40,8 @@ export default function Home() {
   const menuItems = t("menu") || [];
 
   const icons = [
-    <Globe key="portfolio" className="mr-2" />,
-    <Store key="store" className="mr-2" />,
+    <Globe key="portfolio" className="mr-2 text-accent-foreground" />,
+    <Store key="store" className="mr-2 text-accent-foreground" />,
   ];
 
   return (
@@ -68,7 +68,7 @@ export default function Home() {
             <Button
               key={index}
               variant="outline"
-              className="text-primary/20 border-border hover:bg-accent transition-all text-sm md:text-base px-4 py-2 md:px-6 md:py-3 font-semibold rounded-md"
+              className="border-border hover:bg-accent transition-all text-sm md:text-base px-4 py-2 md:px-6 md:py-3 font-semibold rounded-md text-accent-foreground"
               onClick={() => handleMenuClick(item)}
             >
               {icons[index]}
@@ -108,5 +108,3 @@ export default function Home() {
     </main>
   );
 }
-
-    
