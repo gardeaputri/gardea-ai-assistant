@@ -30,12 +30,12 @@ export default function Home() {
           <h1 className="text-4xl font-headline text-primary mb-4">
             Gardea AI Assistant
           </h1>
-          <div className="flex flex-col space-y-3 w-full max-w-xs">
+          <div className="flex flex-col space-y-2 w-full max-w-xs">
             {t("menu").map((item: string, index: number) => (
                <Button 
                 key={index} 
                 variant="default"
-                className="w-full text-lg py-6 rounded-lg shadow-md hover:shadow-lg transition-all"
+                className="w-full rounded-lg shadow-md hover:shadow-lg transition-all"
                 onClick={() => handleMenuClick(item)}
               >
                 {item}
