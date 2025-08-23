@@ -12,13 +12,13 @@
       {
         "name": "Platform E-Commerce",
         "description": "Mengembangkan solusi e-commerce full-stack dengan CMS kustom dan AI terintegrasi untuk rekomendasi yang dipersonalisasi.",
-        "image": "https://placehold.co/600x400/ec7fa9/ffedfa.png",
+        "image": "https://placehold.co/600x400/00E5FF/0A101C.png",
         "hint": "belanja online"
       },
       {
         "name": "Dasbor Data Interaktif",
         "description": "Merancang dan membangun dasbor analitik real-time untuk perusahaan SaaS, meningkatkan aksesibilitas data bagi para pemangku kepentingan.",
-        "image": "https://placehold.co/600x400/be5985/ffedfa.png",
+        "image": "https://placehold.co/600x400/00E5FF/0A101C.png",
         "hint": "grafik diagram"
       }
     ]

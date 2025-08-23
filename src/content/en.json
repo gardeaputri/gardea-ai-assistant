@@ -12,13 +12,13 @@
       {
         "name": "E-Commerce Platform",
         "description": "Developed a full-stack e-commerce solution with a custom CMS and integrated AI for personalized recommendations.",
-        "image": "https://placehold.co/600x400/ec7fa9/ffedfa.png",
+        "image": "https://placehold.co/600x400/00E5FF/0A101C.png",
         "hint": "online shopping"
       },
       {
         "name": "Interactive Data Dashboard",
         "description": "Designed and built a real-time analytics dashboard for a SaaS company, improving data accessibility for stakeholders.",
-        "image": "https://placehold.co/600x400/be5985/ffedfa.png",
+        "image": "https://placehold.co/600x400/00E5FF/0A101C.png",
         "hint": "charts graphs"
       }
     ]

@@ -20,11 +20,11 @@ export function LanguageSelector() {
         value={language}
         onValueChange={(value) => setLanguage(value as Language)}
       >
-        <SelectTrigger className="w-[180px] shadow-neumorphic active:shadow-neumorphic-inset">
+        <SelectTrigger className="w-[180px] bg-background/50 border-white/20">
           <Languages className="mr-2 h-4 w-4" />
           <SelectValue placeholder={t("language_selector_label")} />
         </SelectTrigger>
-        <SelectContent>
+        <SelectContent className="bg-background/80 backdrop-blur-md border-white/20">
           <SelectItem value="en">English</SelectItem>
           <SelectItem value="id">Bahasa Indonesia</SelectItem>
           <SelectItem value="su">Basa Sunda</SelectItem>

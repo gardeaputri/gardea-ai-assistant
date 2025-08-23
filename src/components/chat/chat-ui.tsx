@@ -58,15 +58,15 @@ export function ChatUI() {
       if (option === t("options")[0]) { // Portfolio
         botResponse.text = (
           <div className="space-y-4">
-            <h3 className="font-headline text-lg">{t("portfolio", "title")}</h3>
+            <h3 className="font-headline text-lg text-primary">{t("portfolio", "title")}</h3>
             <div className="grid grid-cols-1 gap-4">
               {t("portfolio", "projects").map((p: Project, i: number) => (
-                <Card key={i} className="shadow-neumorphic-inset">
+                <Card key={i} className="bg-card/50 border-white/10">
                   <CardHeader>
-                    <CardTitle className="font-headline">{p.name}</CardTitle>
+                    <CardTitle className="font-headline text-base text-primary/90">{p.name}</CardTitle>
                   </CardHeader>
                   <CardContent>
-                    {p.image && <Image src={p.image} alt={p.name} width={300} height={200} className="rounded-md mb-2" data-ai-hint={p.hint} />}
+                    {p.image && <Image src={p.image} alt={p.name} width={300} height={200} className="rounded-md mb-2 border border-white/10" data-ai-hint={p.hint} />}
                     <p>{p.description}</p>
                   </CardContent>
                 </Card>
@@ -77,7 +77,7 @@ export function ChatUI() {
       } else if (option === t("options")[1]) { // Services
         botResponse.text = (
           <div>
-            <h3 className="font-headline text-lg">{t("services", "title")}</h3>
+            <h3 className="font-headline text-lg text-primary">{t("services", "title")}</h3>
             <ul className="list-disc list-inside mt-2 space-y-1">
               {t("services", "list").map((s: string, i: number) => <li key={i}>{s}</li>)}
             </ul>
@@ -86,7 +86,7 @@ export function ChatUI() {
       } else if (option === t("options")[2]) { // Contact
         botResponse.text = (
             <div>
-              <h3 className="font-headline text-lg">{t("contact", "title")}</h3>
+              <h3 className="font-headline text-lg text-primary">{t("contact", "title")}</h3>
               <p className="whitespace-pre-wrap mt-2">{t("contact", "info")}</p>
             </div>
         );
@@ -121,18 +121,18 @@ export function ChatUI() {
   };
 
   return (
-    <div className="relative w-full h-screen max-w-4xl mx-auto flex flex-col p-4 md:p-6">
+    <div className="relative w-full h-screen max-w-4xl mx-auto flex flex-col p-4 md:p-6 bg-black/50 backdrop-blur-sm border border-white/10 rounded-xl">
       <LanguageSelector />
-      <h1 className="text-3xl font-headline text-center my-4 text-primary">
+      <h1 className="text-3xl font-headline text-center my-4 text-primary animate-in fade-in-50 duration-500">
         Gardea AI Interact
       </h1>
-      <ScrollArea className="flex-grow w-full rounded-lg shadow-neumorphic-inset bg-background/50 p-4" ref={scrollAreaRef}>
+      <ScrollArea className="flex-grow w-full rounded-lg border border-white/10 bg-background/50 p-4" ref={scrollAreaRef}>
         <div className="px-4">
           {messages.map((message, index) =>
             message.sender === "options" ? (
               <div key={message.id} className="flex flex-wrap gap-2 my-4 justify-start animate-in fade-in-50 slide-in-from-bottom-4 duration-500">
                 {t("options").map((option: string) => (
-                  <Button key={option} variant="outline" className="shadow-neumorphic active:shadow-neumorphic-inset" onClick={() => handleOptionClick(option)}>
+                  <Button key={option} variant="outline" className="bg-secondary/50 border-primary/50 text-primary hover:bg-primary hover:text-primary-foreground" onClick={() => handleOptionClick(option)}>
                     {option}
                   </Button>
                 ))}
@@ -144,7 +144,7 @@ export function ChatUI() {
           {isLoading && !messages.some(m => m.id === 'loading') && (
             <ChatMessage message={{id: 'loading', sender: 'bot', text: (
               <div className="flex items-center gap-2">
-                <LoaderCircle className="w-4 h-4 animate-spin"/>
+                <LoaderCircle className="w-4 h-4 animate-spin text-primary"/>
                 {t('thinking')}
               </div>
             )}} />
@@ -157,13 +157,13 @@ export function ChatUI() {
             value={input}
             onChange={(e) => setInput(e.target.value)}
             placeholder={t("input_placeholder")}
-            className="h-12 pr-12 rounded-lg shadow-neumorphic-inset text-base"
+            className="h-12 pr-12 rounded-lg bg-background/80 border-white/20 text-base focus:ring-primary focus:ring-2"
             disabled={isLoading}
           />
           <Button
             type="submit"
             size="icon"
-            className="absolute right-2 top-1/2 -translate-y-1/2 h-9 w-9 shadow-neumorphic active:shadow-neumorphic-inset"
+            className="absolute right-2 top-1/2 -translate-y-1/2 h-9 w-9 bg-primary hover:bg-primary/80"
             disabled={isLoading || !input.trim()}
           >
             <Send className="h-5 w-5" />
