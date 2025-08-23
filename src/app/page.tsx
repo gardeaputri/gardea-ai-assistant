@@ -45,10 +45,10 @@ export default function Home() {
   ];
 
   return (
-    <main className="relative flex min-h-screen flex-col items-center bg-background p-4 md:p-8 space-y-4">
+    <main className="relative flex h-screen flex-col items-center bg-background p-4 md:p-6">
       <LanguageSelector />
       {/* Header Section */}
-      <div className="flex flex-col items-center text-center w-full">
+      <header className="flex flex-col items-center text-center w-full flex-shrink-0">
         <Avatar className="h-20 w-20 md:h-24 md:w-24 mb-4 border-4 border-primary/20 shadow-lg">
           <AvatarImage src="https://media.licdn.com/dms/image/v2/D5603AQECHZq6Da__Sw/profile-displayphoto-shrink_800_800/B56ZQ6kia.HQAc-/0/1736149444811?e=1758758400&v=beta&t=o5JMgNJB3e7MGSnbzmLf9N8pVdlvfHk3IsHaLZAdkik" alt="Gardea" />
           <AvatarFallback className="bg-primary text-primary-foreground">
@@ -68,7 +68,7 @@ export default function Home() {
             <Button
               key={index}
               variant="outline"
-              className="border-border hover:bg-accent transition-all text-sm md:text-base px-4 py-2 md:px-6 md:py-3 font-semibold rounded-md text-accent-foreground"
+              className="border-border text-accent-foreground hover:bg-accent transition-all text-sm md:text-base px-4 py-2 md:px-6 md:py-3 font-semibold rounded-md"
               onClick={() => handleMenuClick(item)}
             >
               {icons[index]}
@@ -76,35 +76,36 @@ export default function Home() {
             </Button>
           ))}
         </div>
-      </div>
+      </header>
       
       {/* ChatUI Section */}
-      <div className="w-full h-full flex-grow max-w-4xl">
+      <div className="w-full flex-grow max-w-4xl min-h-0">
         <ChatUI />
       </div>
 
-       {/* Social Icons */}
-       <div className="flex justify-center items-center gap-4 mt-4">
-          <Link href="#" passHref>
-            <Button variant="outline" size="icon" className="rounded-full w-10 h-10 md:w-12 md:h-12 bg-card hover:bg-accent border">
-              <WhatsAppIcon className="h-5 w-5 md:h-6 md:w-6 text-primary" />
-            </Button>
-          </Link>
-          <Link href="#" passHref>
-            <Button variant="outline" size="icon" className="rounded-full w-10 h-10 md:w-12 md:h-12 bg-card hover:bg-accent border">
-              <Linkedin className="h-5 w-5 md:h-6 md:w-6 text-primary" />
-            </Button>
-          </Link>
-          <Link href="#" passHref>
-            <Button variant="outline" size="icon" className="rounded-full w-10 h-10 md:w-12 md:h-12 bg-card hover:bg-accent border">
-              <Github className="h-5 w-5 md:h-6 md:w-6 text-primary" />
-            </Button>
-          </Link>
-        </div>
-        {/* Copyright */}
-        <p className="text-xs md:text-sm text-muted-foreground mt-4 flex items-center gap-1.5">
-            Made with <Heart className="w-4 h-4 text-primary animate-heartbeat" /> by <span className="font-bold text-foreground">gardeaputri</span>
-        </p>
+       {/* Social Icons & Copyright */}
+       <footer className="flex-shrink-0 pt-4">
+          <div className="flex justify-center items-center gap-4">
+              <Link href="#" passHref>
+                <Button variant="outline" size="icon" className="rounded-full w-10 h-10 md:w-12 md:h-12 bg-card hover:bg-accent border">
+                  <WhatsAppIcon className="h-5 w-5 md:h-6 md:w-6 text-primary" />
+                </Button>
+              </Link>
+              <Link href="#" passHref>
+                <Button variant="outline" size="icon" className="rounded-full w-10 h-10 md:w-12 md:h-12 bg-card hover:bg-accent border">
+                  <Linkedin className="h-5 w-5 md:h-6 md:w-6 text-primary" />
+                </Button>
+              </Link>
+              <Link href="#" passHref>
+                <Button variant="outline" size="icon" className="rounded-full w-10 h-10 md:w-12 md:h-12 bg-card hover:bg-accent border">
+                  <Github className="h-5 w-5 md:h-6 md:w-6 text-primary" />
+                </Button>
+              </Link>
+          </div>
+          <p className="text-xs md:text-sm text-muted-foreground mt-4 flex items-center justify-center gap-1.5">
+              Made with <Heart className="w-4 h-4 text-primary animate-heartbeat" /> by <span className="font-bold text-foreground">gardeaputri</span>
+          </p>
+       </footer>
     </main>
   );
 }

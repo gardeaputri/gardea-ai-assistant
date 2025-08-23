@@ -109,10 +109,13 @@ export function ChatUI() {
 
   useEffect(() => {
     if (scrollAreaRef.current) {
-      scrollAreaRef.current.scrollTo({
-        top: scrollAreaRef.current.scrollHeight,
-        behavior: "smooth",
-      });
+      const scrollableNode = scrollAreaRef.current.querySelector('div[data-radix-scroll-area-viewport]');
+      if (scrollableNode) {
+        scrollableNode.scrollTo({
+          top: scrollableNode.scrollHeight,
+          behavior: "smooth",
+        });
+      }
     }
   }, [messages]);
 
@@ -142,8 +145,8 @@ export function ChatUI() {
   return (
     <div className="relative w-full h-full max-w-4xl mx-auto flex flex-col bg-card border rounded-2xl shadow-lg">
        
-      <ScrollArea className="flex-grow w-full rounded-lg bg-background p-4" ref={scrollAreaRef}>
-        <div className="px-4">
+      <ScrollArea className="flex-grow w-full rounded-lg bg-background" ref={scrollAreaRef}>
+        <div className="p-4">
           {messages.map((message) =>
              <ChatMessage key={message.id} message={message} />
           )}
@@ -158,25 +161,25 @@ export function ChatUI() {
           )}
         </div>
       </ScrollArea>
-      <form onSubmit={handleSubmit} className="mt-4 p-4 border-t">
-        <div className="relative">
-          <Input
-            value={input}
-            onChange={(e) => setInput(e.target.value)}
-            placeholder={t("input_placeholder")}
-            className="h-12 pr-12 rounded-lg bg-background border text-base focus:ring-primary focus:ring-2 shadow-inner"
-            disabled={isLoading}
-          />
-          <Button
-            type="submit"
-            size="icon"
-            className="absolute right-2 top-1/2 -translate-y-1/2 h-9 w-9 bg-primary hover:bg-primary/80 rounded-full"
-            disabled={isLoading || !input.trim()}
-          >
-            <Send className="h-5 w-5" />
-          </Button>
-        </div>
-      </form>
+      <div className="p-4 border-t bg-card rounded-b-2xl">
+        <form onSubmit={handleSubmit} className="relative">
+            <Input
+              value={input}
+              onChange={(e) => setInput(e.target.value)}
+              placeholder={t("input_placeholder")}
+              className="h-12 pr-12 rounded-lg bg-background border text-base focus:ring-primary focus:ring-2 shadow-inner"
+              disabled={isLoading}
+            />
+            <Button
+              type="submit"
+              size="icon"
+              className="absolute right-2 top-1/2 -translate-y-1/2 h-9 w-9 bg-primary hover:bg-primary/80 rounded-full"
+              disabled={isLoading || !input.trim()}
+            >
+              <Send className="h-5 w-5" />
+            </Button>
+        </form>
+      </div>
     </div>
   );
 }
