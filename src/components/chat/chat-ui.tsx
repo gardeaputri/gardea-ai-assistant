@@ -123,13 +123,7 @@ export function ChatUI() {
   return (
     <div className="relative w-full h-screen max-w-4xl mx-auto flex flex-col p-4 md:p-6 bg-background/80 backdrop-blur-sm border border-primary/10 rounded-2xl shadow-2xl shadow-primary/10">
       <LanguageSelector />
-       <div className="flex items-center justify-center gap-2">
-        <Sparkles className="h-8 w-8 text-primary animate-pulse" />
-        <h1 className="text-3xl font-headline text-center my-4 text-primary animate-in fade-in-50 duration-500">
-            Gardea AI Interact
-        </h1>
-        <Sparkles className="h-8 w-8 text-primary animate-pulse" />
-      </div>
+       
       <ScrollArea className="flex-grow w-full rounded-lg border border-primary/10 bg-white/50 p-4" ref={scrollAreaRef}>
         <div className="px-4">
           {messages.map((message, index) =>
