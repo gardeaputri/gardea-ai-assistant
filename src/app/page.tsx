@@ -2,7 +2,7 @@
 "use client";
 
 import { ChatUI } from "@/components/chat/chat-ui";
-import { Avatar, AvatarFallback } from "@/components/ui/avatar";
+import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
 import { Button } from "@/components/ui/button";
 import { Heart, Globe, Store } from "lucide-react";
 import { useLanguage } from "@/hooks/use-language";
@@ -30,6 +30,7 @@ export default function Home() {
       {/* Header Section */}
       <div className="flex flex-col items-center text-center">
         <Avatar className="h-24 w-24 mb-4 border-4 border-primary/50 shadow-lg shadow-primary/20">
+          <AvatarImage src="https://media.licdn.com/dms/image/v2/D5603AQECHZq6Da__Sw/profile-displayphoto-shrink_800_800/B56ZQ6kia.HQAc-/0/1736149444811?e=1758758400&v=beta&t=o5JMgNJB3e7MGSnbzmLf9N8pVdlvfHk3IsHaLZAdkik" alt="Gardea" />
           <AvatarFallback className="bg-primary text-primary-foreground">
             <Heart size={48} />
           </AvatarFallback>
