@@ -17,6 +17,10 @@ export default function Home() {
     console.log("Menu item clicked:", option);
   };
 
+  const menuItems = t("menu") || [];
+  const row1 = menuItems.slice(0, 3);
+  const row2 = menuItems.slice(3, 6);
+
   return (
     <main className="relative flex min-h-screen flex-col items-center bg-background p-4 space-y-4">
       <LanguageSelector />
@@ -31,17 +35,31 @@ export default function Home() {
           Gardea AI Assistant
         </h1>
         {/* Menu Section */}
-        <div className="flex flex-wrap justify-center gap-2 mb-4">
-          {t("menu").map((item: string, index: number) => (
-            <Button
-              key={index}
-              variant="outline"
-              className="rounded-full shadow-md hover:shadow-lg hover:bg-primary/10 transition-all text-sm px-4 py-2"
-              onClick={() => handleMenuClick(item)}
-            >
-              {item}
-            </Button>
-          ))}
+        <div className="flex flex-col items-center gap-2 mb-4">
+          <div className="flex flex-wrap justify-center gap-2">
+            {row1.map((item: string, index: number) => (
+              <Button
+                key={index}
+                variant="outline"
+                className="rounded-full shadow-md hover:shadow-lg hover:bg-primary/10 transition-all text-sm px-4 py-2"
+                onClick={() => handleMenuClick(item)}
+              >
+                {item}
+              </Button>
+            ))}
+          </div>
+          <div className="flex flex-wrap justify-center gap-2">
+            {row2.map((item: string, index: number) => (
+              <Button
+                key={index}
+                variant="outline"
+                className="rounded-full shadow-md hover:shadow-lg hover:bg-primary/10 transition-all text-sm px-4 py-2"
+                onClick={() => handleMenuClick(item)}
+              >
+                {item}
+              </Button>
+            ))}
+          </div>
         </div>
       </div>
       
