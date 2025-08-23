@@ -57,11 +57,11 @@ export default function Home() {
             <Heart size={32} className="animate-heartbeat" />
           </AvatarFallback>
         </Avatar>
-        <div className="flex items-center justify-center gap-2 mb-2 md:mb-3">
+        <div className="flex flex-col items-center justify-center gap-1 mb-2 md:mb-3">
+            <Bot className="h-6 w-6 text-primary animate-float md:h-7 md:w-7" />
             <h1 className="text-xl font-headline font-bold text-primary md:text-2xl">
                 Gardea AI Assistant
             </h1>
-            <Bot className="h-6 w-6 text-primary animate-float md:h-7 md:w-7" />
         </div>
         
         {/* Menu Section */}
@@ -72,7 +72,7 @@ export default function Home() {
                     <Button
                     key={index}
                     variant="outline"
-                    className="w-full rounded-md border-muted-foreground/50 text-primary/80 hover:bg-accent/50 transition-all text-xs md:text-sm px-2 py-2 font-semibold"
+                    className="w-full rounded-md border-muted-foreground/50 text-accent-foreground hover:bg-accent/50 transition-all text-xs md:text-sm px-2 py-2 font-semibold"
                     onClick={() => handleMenuClick(item)}
                     >
                     {icons[index]}
@@ -87,7 +87,7 @@ export default function Home() {
                     <Button
                     key={index + 2}
                     variant="outline"
-                    className="w-full rounded-md border-muted-foreground/50 text-primary/80 hover:bg-accent/50 transition-all text-xs md:text-sm px-2 py-2 font-semibold"
+                    className="w-full rounded-md border-muted-foreground/50 text-accent-foreground hover:bg-accent/50 transition-all text-xs md:text-sm px-2 py-2 font-semibold"
                     onClick={() => handleMenuClick(item)}
                     >
                     {icons[index + 2]}
@@ -130,5 +130,3 @@ export default function Home() {
     </main>
   );
 }
-
-    
