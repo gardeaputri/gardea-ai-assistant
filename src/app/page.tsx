@@ -4,7 +4,7 @@
 import { ChatUI } from "@/components/chat/chat-ui";
 import { Avatar, AvatarFallback } from "@/components/ui/avatar";
 import { Button } from "@/components/ui/button";
-import { Heart, Sparkles, Store } from "lucide-react";
+import { Heart, Globe, Store } from "lucide-react";
 import { useLanguage } from "@/hooks/use-language";
 import { LanguageSelector } from "@/components/language-selector";
 
@@ -20,7 +20,7 @@ export default function Home() {
   const menuItems = t("menu") || [];
 
   const icons = [
-    <Sparkles key="portfolio" className="mr-2" />,
+    <Globe key="portfolio" className="mr-2" />,
     <Store key="store" className="mr-2" />,
   ];
 
