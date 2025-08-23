@@ -10,25 +10,25 @@
     --card-foreground: 240 10% 3.9%;
     --popover: 0 0% 100%;
     --popover-foreground: 240 10% 3.9%;
-    --primary: 350 78% 46%; /* Maroon */
+    --primary: 340 82% 52%; /* Hot Pink */
     --primary-foreground: 0 0% 100%; /* White */
     --secondary: 240 4.8% 95.9%; /* Light Gray */
     --secondary-foreground: 240 5.9% 10%;
     --muted: 240 4.8% 95.9%;
     --muted-foreground: 240 3.8% 46.1%;
-    --accent: 350 80% 96%; /* Very Light Maroon/Pink */
-    --accent-foreground: 350 60% 30%;
+    --accent: 340 82% 96%; /* Very Light Pink */
+    --accent-foreground: 340 60% 30%;
     --destructive: 0 84.2% 60.2%;
     --destructive-foreground: 0 0% 98%;
     --border: 240 5.9% 90%;
     --input: 240 5.9% 90%;
-    --ring: 350 78% 46%;
+    --ring: 340 82% 52%;
     --radius: 1.2rem;
-    --chart-1: 350 70% 50%;
-    --chart-2: 350 75% 65%;
+    --chart-1: 340 70% 50%;
+    --chart-2: 340 75% 65%;
     --chart-3: 0 0% 98%;
-    --chart-4: 350 80% 80%;
-    --chart-5: 350 85% 90%;
+    --chart-4: 340 80% 80%;
+    --chart-5: 340 85% 90%;
   }
 
   .dark {
@@ -38,24 +38,24 @@
     --card-foreground: 0 0% 98%;
     --popover: 240 10% 8%;
     --popover-foreground: 0 0% 98%;
-    --primary: 350 78% 56%;
+    --primary: 340 82% 62%;
     --primary-foreground: 0 0% 100%;
-    --secondary: 350 15% 15%;
+    --secondary: 340 15% 15%;
     --secondary-foreground: 0 0% 98%;
-    --muted: 350 15% 15%;
+    --muted: 340 15% 15%;
     --muted-foreground: 0 0% 65%;
-    --accent: 350 78% 30%;
-    --accent-foreground: 350 60% 80%;
+    --accent: 340 82% 30%;
+    --accent-foreground: 340 60% 80%;
     --destructive: 0 63% 31%;
     --destructive-foreground: 0 0% 98%;
-    --border: 350 15% 25%;
-    --input: 350 15% 25%;
-    --ring: 350 78% 56%;
-    --chart-1: 350 70% 50%;
-    --chart-2: 350 75% 65%;
+    --border: 340 15% 25%;
+    --input: 340 15% 25%;
+    --ring: 340 82% 62%;
+    --chart-1: 340 70% 50%;
+    --chart-2: 340 75% 65%;
     --chart-3: 0 0% 98%;
-    --chart-4: 350 80% 80%;
-    --chart-5: 350 85% 90%;
+    --chart-4: 340 80% 80%;
+    --chart-5: 340 85% 90%;
   }
 }
 
