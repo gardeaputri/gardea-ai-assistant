@@ -4,7 +4,7 @@
 import { ChatUI } from "@/components/chat/chat-ui";
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
 import { Button } from "@/components/ui/button";
-import { Heart, Globe, Store, Linkedin, Github, Bot } from "lucide-react";
+import { Heart, Globe, Store, Bot, ShoppingBag, Sparkles, Linkedin, Github } from "lucide-react";
 import { useLanguage } from "@/hooks/use-language";
 import { LanguageSelector } from "@/components/language-selector";
 import Link from "next/link";
@@ -40,41 +40,62 @@ export default function Home() {
   const menuItems = t("menu") || [];
 
   const icons = [
-    <Globe key="portfolio" className="mr-2 text-accent-foreground" />,
-    <Store key="store" className="mr-2 text-accent-foreground" />,
+    <Globe key="portfolio" className="mr-2 text-primary/80" />,
+    <Store key="store" className="mr-2 text-primary/80" />,
+    <ShoppingBag key="affiliate" className="mr-2 text-primary/80" />,
+    <Sparkles key="services" className="mr-2 text-primary/80" />,
   ];
 
   return (
-    <main className="relative flex h-[100svh] flex-col items-center bg-background p-2 md:p-6">
+    <main className="relative flex h-[100svh] flex-col items-center bg-background p-2 md:p-4">
       <LanguageSelector />
       {/* Header Section */}
       <header className="flex flex-col items-center text-center w-full flex-shrink-0 mb-2 md:mb-4">
-        <Avatar className="h-16 w-16 md:h-24 md:w-24 mb-2 md:mb-4 border-4 border-primary/20 shadow-lg">
+        <Avatar className="h-16 w-16 mb-2 border-4 border-primary/20 shadow-lg md:h-20 md:w-20 md:mb-3">
           <AvatarImage src="https://media.licdn.com/dms/image/v2/D5603AQECHZq6Da__Sw/profile-displayphoto-shrink_800_800/B56ZQ6kia.HQAc-/0/1736149444811?e=1758758400&v=beta&t=o5JMgNJB3e7MGSnbzmLf9N8pVdlvfHk3IsHaLZAdkik" alt="Gardea" />
           <AvatarFallback className="bg-primary text-primary-foreground">
             <Heart size={32} className="animate-heartbeat" />
           </AvatarFallback>
         </Avatar>
-        <div className="flex items-center justify-center gap-2 mb-2 md:mb-4">
-            <h1 className="text-xl md:text-3xl font-headline font-bold text-primary">
+        <div className="flex items-center justify-center gap-2 mb-2 md:mb-3">
+            <h1 className="text-xl font-headline font-bold text-primary md:text-2xl">
                 Gardea AI Assistant
             </h1>
-            <Bot className="h-6 w-6 md:h-8 md:w-8 text-primary animate-float" />
+            <Bot className="h-6 w-6 text-primary animate-float md:h-7 md:w-7" />
         </div>
         
         {/* Menu Section */}
-        <div className="flex flex-wrap justify-center gap-2 md:gap-4">
-          {menuItems.map((item: string, index: number) => (
-            <Button
-              key={index}
-              variant="outline"
-              className="rounded-md border-muted-foreground/50 text-accent-foreground/80 hover:bg-accent transition-all text-sm md:text-base px-4 py-2 font-semibold"
-              onClick={() => handleMenuClick(item)}
-            >
-              {icons[index]}
-              {item}
-            </Button>
-          ))}
+        <div className="flex flex-col items-center gap-2 md:gap-3 w-full max-w-xs sm:max-w-sm md:max-w-md">
+          {menuItems.length > 0 && (
+            <div className="flex w-full justify-center gap-2 md:gap-3">
+                {menuItems.slice(0,2).map((item: string, index: number) => (
+                    <Button
+                    key={index}
+                    variant="outline"
+                    className="w-full rounded-md border-muted-foreground/50 text-primary/80 hover:bg-accent/50 transition-all text-xs md:text-sm px-2 py-2 font-semibold"
+                    onClick={() => handleMenuClick(item)}
+                    >
+                    {icons[index]}
+                    {item}
+                    </Button>
+                ))}
+            </div>
+          )}
+          {menuItems.length > 2 && (
+             <div className="flex w-full justify-center gap-2 md:gap-3">
+                {menuItems.slice(2,4).map((item: string, index: number) => (
+                    <Button
+                    key={index + 2}
+                    variant="outline"
+                    className="w-full rounded-md border-muted-foreground/50 text-primary/80 hover:bg-accent/50 transition-all text-xs md:text-sm px-2 py-2 font-semibold"
+                    onClick={() => handleMenuClick(item)}
+                    >
+                    {icons[index + 2]}
+                    {item}
+                    </Button>
+                ))}
+            </div>
+          )}
         </div>
       </header>
       
@@ -109,3 +130,5 @@ export default function Home() {
     </main>
   );
 }
+
+    

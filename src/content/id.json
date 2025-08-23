@@ -42,7 +42,9 @@
   "input_placeholder": "Ketik sesuatu yang lucu...",
   "language_selector_label": "Bahasa",
   "menu": [
-    "Portofolio Website Gardea",
-    "Toko Digital Gardea"
+    "Portofolio Website",
+    "Toko Digital",
+    "Produk Afiliasi",
+    "Layanan Gardea"
   ]
 }
