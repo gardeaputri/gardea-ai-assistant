@@ -5,47 +5,48 @@ import { ChatUI } from "@/components/chat/chat-ui";
 import { Avatar, AvatarFallback } from "@/components/ui/avatar";
 import { Button } from "@/components/ui/button";
 import { Heart } from "lucide-react";
-import { useState } from "react";
 import { useLanguage } from "@/hooks/use-language";
 
 export default function Home() {
-  const [showChat, setShowChat] = useState(false);
   const { t } = useLanguage();
 
   const handleMenuClick = (option: string) => {
-    // For now, all menu options will open the chat.
-    // This can be expanded later to show different content.
-    setShowChat(true);
+    // This function can be used to handle navigation later.
+    // For now, it does nothing as requested.
+    console.log("Menu item clicked:", option);
   };
 
   return (
-    <main className="flex min-h-screen flex-col items-center justify-center bg-background p-4">
-      {!showChat ? (
-        <div className="flex flex-col items-center text-center animate-in fade-in-50 duration-500">
-          <Avatar className="h-24 w-24 mb-4 border-4 border-primary/50 shadow-lg shadow-primary/20">
-            <AvatarFallback className="bg-primary text-primary-foreground">
-              <Heart size={48} />
-            </AvatarFallback>
-          </Avatar>
-          <h1 className="text-4xl font-headline text-primary mb-4">
-            Gardea AI Assistant
-          </h1>
-          <div className="flex flex-col space-y-2 w-full max-w-xs">
-            {t("menu").map((item: string, index: number) => (
-               <Button 
-                key={index} 
-                variant="default"
-                className="w-full rounded-lg shadow-md hover:shadow-lg transition-all"
-                onClick={() => handleMenuClick(item)}
-              >
-                {item}
-              </Button>
-            ))}
-          </div>
+    <main className="flex min-h-screen flex-col items-center bg-background p-4 space-y-4">
+      {/* Header Section */}
+      <div className="flex flex-col items-center text-center">
+        <Avatar className="h-24 w-24 mb-4 border-4 border-primary/50 shadow-lg shadow-primary/20">
+          <AvatarFallback className="bg-primary text-primary-foreground">
+            <Heart size={48} />
+          </AvatarFallback>
+        </Avatar>
+        <h1 className="text-4xl font-headline text-primary mb-4">
+          Gardea AI Assistant
+        </h1>
+        {/* Menu Section */}
+        <div className="flex flex-wrap justify-center gap-2 mb-4">
+          {t("menu").map((item: string, index: number) => (
+            <Button
+              key={index}
+              variant="outline"
+              className="rounded-full shadow-md hover:shadow-lg hover:bg-primary/10 transition-all text-sm px-4 py-2"
+              onClick={() => handleMenuClick(item)}
+            >
+              {item}
+            </Button>
+          ))}
         </div>
-      ) : (
-         <ChatUI />
-      )}
+      </div>
+      
+      {/* ChatUI Section */}
+      <div className="w-full h-full flex-grow">
+        <ChatUI />
+      </div>
     </main>
   );
 }
