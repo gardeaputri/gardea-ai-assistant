@@ -49,17 +49,17 @@ export default function Home() {
       <LanguageSelector />
       {/* Header Section */}
       <header className="flex flex-col items-center text-center w-full flex-shrink-0">
-        <Avatar className="h-20 w-20 md:h-24 md:w-24 mb-4 border-4 border-primary/20 shadow-lg">
+        <Avatar className="h-16 w-16 md:h-24 md:w-24 mb-3 md:mb-4 border-4 border-primary/20 shadow-lg">
           <AvatarImage src="https://media.licdn.com/dms/image/v2/D5603AQECHZq6Da__Sw/profile-displayphoto-shrink_800_800/B56ZQ6kia.HQAc-/0/1736149444811?e=1758758400&v=beta&t=o5JMgNJB3e7MGSnbzmLf9N8pVdlvfHk3IsHaLZAdkik" alt="Gardea" />
           <AvatarFallback className="bg-primary text-primary-foreground">
             <Heart size={48} className="animate-heartbeat" />
           </AvatarFallback>
         </Avatar>
-        <div className="flex items-center justify-center gap-2 mb-4">
-            <h1 className="text-2xl md:text-3xl font-headline font-bold text-primary">
+        <div className="flex items-center justify-center gap-2 mb-3 md:mb-4">
+            <h1 className="text-xl md:text-3xl font-headline font-bold text-primary">
                 Gardea AI Assistant
             </h1>
-            <Bot className="h-7 w-7 md:h-8 md:w-8 text-primary animate-float" />
+            <Bot className="h-6 w-6 md:h-8 md:w-8 text-primary animate-float" />
         </div>
         
         {/* Menu Section */}
@@ -68,7 +68,7 @@ export default function Home() {
             <Button
               key={index}
               variant="outline"
-              className="border-border text-accent-foreground hover:bg-accent transition-all text-sm md:text-base px-4 py-2 md:px-6 md:py-3 font-semibold rounded-md"
+              className="border-accent-foreground/30 text-accent-foreground hover:bg-accent transition-all text-sm md:text-base px-4 py-2 font-semibold rounded-md"
               onClick={() => handleMenuClick(item)}
             >
               {icons[index]}

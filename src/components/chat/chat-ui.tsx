@@ -86,14 +86,14 @@ export function ChatUI() {
           sender: "bot",
           text: (
             <div>
-              <p>{t("greeting")}</p>
-              <div className="flex flex-wrap gap-2 mt-4">
+              <p className="text-sm md:text-base">{t("greeting")}</p>
+              <div className="flex flex-wrap gap-2 mt-3">
                 {options.map((option: string) => (
                   <Button
                     key={option}
                     variant="outline"
                     size="sm"
-                    className="bg-card hover:bg-accent"
+                    className="bg-card hover:bg-accent text-xs md:text-sm"
                     onClick={() => handleOptionClick(option)}
                   >
                     {option}
