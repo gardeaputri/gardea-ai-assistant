@@ -10,8 +10,8 @@ export default {
   theme: {
     extend: {
       fontFamily: {
-        body: ['Inter', 'sans-serif'],
-        headline: ['Inter', 'sans-serif'],
+        body: ['var(--font-inter)', 'Inter', 'sans-serif'],
+        headline: ['var(--font-space-grotesk)', '"Space Grotesk"', 'sans-serif'],
         code: ['monospace'],
       },
       colors: {
@@ -70,6 +70,10 @@ export default {
         lg: 'var(--radius)',
         md: 'calc(var(--radius) - 2px)',
         sm: 'calc(var(--radius) - 4px)',
+      },
+      boxShadow: {
+        'neumorphic': '6px 6px 12px hsl(var(--background) / 0.6), -6px -6px 12px hsl(var(--primary-foreground) / 0.8)',
+        'neumorphic-inset': 'inset 6px 6px 12px hsl(var(--background) / 0.6), inset -6px -6px 12px hsl(var(--primary-foreground) / 0.8)',
       },
       keyframes: {
         'accordion-down': {

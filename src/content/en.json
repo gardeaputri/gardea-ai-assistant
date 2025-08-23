@@ -1,0 +1,43 @@
+{
+  "greeting": "Hello! I'm Gardea, your personal assistant. How can I help you today?",
+  "options": [
+    "Portfolio",
+    "Services",
+    "Contact",
+    "Ask a General Question"
+  ],
+  "portfolio": {
+    "title": "Here is my portfolio:",
+    "projects": [
+      {
+        "name": "E-Commerce Platform",
+        "description": "Developed a full-stack e-commerce solution with a custom CMS and integrated AI for personalized recommendations.",
+        "image": "https://placehold.co/600x400/ec7fa9/ffedfa.png",
+        "hint": "online shopping"
+      },
+      {
+        "name": "Interactive Data Dashboard",
+        "description": "Designed and built a real-time analytics dashboard for a SaaS company, improving data accessibility for stakeholders.",
+        "image": "https://placehold.co/600x400/be5985/ffedfa.png",
+        "hint": "charts graphs"
+      }
+    ]
+  },
+  "services": {
+    "title": "I offer the following services:",
+    "list": [
+      "Custom Web Application Development",
+      "Generative AI & Chatbot Integration",
+      "UI/UX Design with Neumorphism",
+      "Cloud Infrastructure & Deployment"
+    ]
+  },
+  "contact": {
+    "title": "You can reach me here:",
+    "info": "Email: contact@gardea.ai\nLinkedIn: linkedin.com/in/gardea-ai"
+  },
+  "general_question_prompt": "Of course. What would you like to know?",
+  "thinking": "Thinking...",
+  "input_placeholder": "Type your message...",
+  "language_selector_label": "Language"
+}

@@ -1,0 +1,43 @@
+{
+  "greeting": "Wilujeng! Abdi Gardea, asisten pribadi anjeun. Tiasa abdi ngabantosan dinten ieu?",
+  "options": [
+    "Portofolio",
+    "Layanan",
+    "Kontak",
+    "Tanyakeun Patarosan Umum"
+  ],
+  "portfolio": {
+    "title": "Ieu portofolio abdi:",
+    "projects": [
+      {
+        "name": "Platform E-Commerce",
+        "description": "Ngembangkeun solusi e-commerce full-stack sareng CMS khusus sareng AI terintegrasi pikeun rékomendasi pribadi.",
+        "image": "https://placehold.co/600x400/ec7fa9/ffedfa.png",
+        "hint": "balanja online"
+      },
+      {
+        "name": "Dasbor Data Interaktif",
+        "description": "Ngararancang sareng ngawangun dasbor analitik real-time pikeun perusahaan SaaS, ningkatkeun aksésibilitas data pikeun pamangku kapentingan.",
+        "image": "https://placehold.co/600x400/be5985/ffedfa.png",
+        "hint": "grafik diagram"
+      }
+    ]
+  },
+  "services": {
+    "title": "Abdi nawiskeun jasa ieu:",
+    "list": [
+      "Pamekaran Aplikasi Wéb Adat",
+      "Integrasi AI Generatif & Chatbot",
+      "Desain UI/UX kalayan Neumorphism",
+      "Infrastruktur & Panyebaran Cloud"
+    ]
+  },
+  "contact": {
+    "title": "Anjeun tiasa ngahubungi abdi di dieu:",
+    "info": "Email: kontak@gardea.ai\nLinkedIn: linkedin.com/in/gardea-ai"
+  },
+  "general_question_prompt": "Tangtos. Naon anu anjeun hoyong terang?",
+  "thinking": "Nuju mikir...",
+  "input_placeholder": "Ketik pesen anjeun...",
+  "language_selector_label": "Basa"
+}

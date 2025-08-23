@@ -1,0 +1,43 @@
+{
+  "greeting": "Halo! Saya Gardea, asisten pribadi Anda. Ada yang bisa saya bantu hari ini?",
+  "options": [
+    "Portofolio",
+    "Layanan",
+    "Kontak",
+    "Ajukan Pertanyaan Umum"
+  ],
+  "portfolio": {
+    "title": "Ini portofolio saya:",
+    "projects": [
+      {
+        "name": "Platform E-Commerce",
+        "description": "Mengembangkan solusi e-commerce full-stack dengan CMS kustom dan AI terintegrasi untuk rekomendasi yang dipersonalisasi.",
+        "image": "https://placehold.co/600x400/ec7fa9/ffedfa.png",
+        "hint": "belanja online"
+      },
+      {
+        "name": "Dasbor Data Interaktif",
+        "description": "Merancang dan membangun dasbor analitik real-time untuk perusahaan SaaS, meningkatkan aksesibilitas data bagi para pemangku kepentingan.",
+        "image": "https://placehold.co/600x400/be5985/ffedfa.png",
+        "hint": "grafik diagram"
+      }
+    ]
+  },
+  "services": {
+    "title": "Saya menawarkan layanan berikut:",
+    "list": [
+      "Pengembangan Aplikasi Web Kustom",
+      "Integrasi AI Generatif & Chatbot",
+      "Desain UI/UX dengan Neumorphism",
+      "Infrastruktur & Penerapan Cloud"
+    ]
+  },
+  "contact": {
+    "title": "Anda dapat menghubungi saya di sini:",
+    "info": "Email: kontak@gardea.ai\nLinkedIn: linkedin.com/in/gardea-ai"
+  },
+  "general_question_prompt": "Tentu saja. Apa yang ingin Anda ketahui?",
+  "thinking": "Sedang berpikir...",
+  "input_placeholder": "Ketik pesan Anda...",
+  "language_selector_label": "Bahasa"
+}
