@@ -4,9 +4,29 @@
 import { ChatUI } from "@/components/chat/chat-ui";
 import { Avatar, AvatarFallback, AvatarImage } from "@/components/ui/avatar";
 import { Button } from "@/components/ui/button";
-import { Heart, Globe, Store } from "lucide-react";
+import { Heart, Globe, Store, Linkedin, Github } from "lucide-react";
 import { useLanguage } from "@/hooks/use-language";
 import { LanguageSelector } from "@/components/language-selector";
+import Link from "next/link";
+
+const WhatsAppIcon = (props: React.SVGProps<SVGSVGElement>) => (
+    <svg
+      {...props}
+      xmlns="http://www.w3.org/2000/svg"
+      width="24"
+      height="24"
+      viewBox="0 0 24 24"
+      fill="currentColor"
+      stroke="currentColor"
+      strokeWidth="0"
+      strokeLinecap="round"
+      strokeLinejoin="round"
+    >
+      <path d="M16.75 13.96c.25.13.42.2.46.28.05.09.05.4.02.75-.03.35-.2.68-.35.83-.15.15-.33.25-.53.25-.22,0-.42-.05-.63-.1a5.6,5.6,0,0,1-2.13-.89,10,10,0,0,1-3.48-3.48,5.6,5.6,0,0,1-.89-2.13c-.05-.21-.1-.4-.1-.63a.62.62,0,0,1,.25-.53c.15-.15.48-.32.83-.35.35-.03.65,0,.75.02.08,0,.2,0,.28.46s.45,1.08.48,1.16.05.1.03.18c-.03.08-.05.1-.1.15s-.12.13-.18.2a.53.53,0,0,0-.2.42c0,.13.03.25.08.35a7.42,7.42,0,0,0,3.32,3.32c.1.05.22.08.35.08a.53.53,0,0,0,.42-.2c.07-.06.12-.13.15-.18s.05-.1.18-.1.13.03,1.16.48Z" />
+      <path d="M12.06,2.25A10,10,0,0,0,3.81,15.68l-1.56,5.6,5.78-1.53A10,10,0,1,0,12.06,2.25h0M9.79,18.47a8.39,8.39,0,0,1-4.27-1.12l-.3-.18-3.12.82.83-3.05-.2-.31a8.39,8.39,0,0,1,6.29-9.87,8.34,8.34,0,0,1,9.81,5.4,8.4,8.4,0,0,1-5.43,9.81h0Z" />
+    </svg>
+  );
+
 
 export default function Home() {
   const { t } = useLanguage();
@@ -35,9 +55,7 @@ export default function Home() {
             <Heart size={48} />
           </AvatarFallback>
         </Avatar>
-        <h1 className="text-4xl font-headline text-primary mb-4">
-          Gardea AI Assistant
-        </h1>
+        
         {/* Menu Section */}
         <div className="flex flex-wrap justify-center gap-4 mb-4">
           {menuItems.map((item: string, index: number) => (
@@ -58,6 +76,25 @@ export default function Home() {
       <div className="w-full h-full flex-grow">
         <ChatUI />
       </div>
+
+       {/* Social Icons */}
+       <div className="flex justify-center items-center gap-4 mt-4">
+          <Link href="#" passHref>
+            <Button variant="outline" size="icon" className="rounded-full w-12 h-12 bg-primary/10 hover:bg-primary/20 border-primary/20">
+              <WhatsAppIcon className="h-6 w-6 text-primary" />
+            </Button>
+          </Link>
+          <Link href="#" passHref>
+            <Button variant="outline" size="icon" className="rounded-full w-12 h-12 bg-primary/10 hover:bg-primary/20 border-primary/20">
+              <Linkedin className="h-6 w-6 text-primary" />
+            </Button>
+          </Link>
+          <Link href="#" passHref>
+            <Button variant="outline" size="icon" className="rounded-full w-12 h-12 bg-primary/10 hover:bg-primary/20 border-primary/20">
+              <Github className="h-6 w-6 text-primary" />
+            </Button>
+          </Link>
+        </div>
     </main>
   );
 }
