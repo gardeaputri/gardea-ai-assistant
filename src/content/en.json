@@ -1,43 +1,43 @@
 {
-  "greeting": "Hello! I'm Gardea, your personal assistant. How can I help you today?",
+  "greeting": "Hii! I'm Gardea, your super cute assistant! How can I help you today, friend? 💖",
   "options": [
-    "Portfolio",
-    "Services",
-    "Contact",
-    "Ask a General Question"
+    "My Creations",
+    "What I Do",
+    "Let's Chat!",
+    "Ask Me Anything!"
   ],
   "portfolio": {
-    "title": "Here is my portfolio:",
+    "title": "Here are some of my creations! ✨",
     "projects": [
       {
-        "name": "E-Commerce Platform",
-        "description": "Developed a full-stack e-commerce solution with a custom CMS and integrated AI for personalized recommendations.",
-        "image": "https://placehold.co/600x400/00E5FF/0A101C.png",
-        "hint": "online shopping"
+        "name": "Sparkle-Mart",
+        "description": "I built a super cute e-commerce store with a custom CMS and some AI magic for finding your perfect items!",
+        "image": "https://placehold.co/600x400/f8bbd0/4a148c.png",
+        "hint": "cute online shopping"
       },
       {
-        "name": "Interactive Data Dashboard",
-        "description": "Designed and built a real-time analytics dashboard for a SaaS company, improving data accessibility for stakeholders.",
-        "image": "https://placehold.co/600x400/00E5FF/0A101C.png",
-        "hint": "charts graphs"
+        "name": "Dreamy Data Dashboard",
+        "description": "I made this pretty dashboard to help a cool company see all their data in a fun and easy way!",
+        "image": "https://placehold.co/600x400/f48fb1/4a148c.png",
+        "hint": "pink charts graphs"
       }
     ]
   },
   "services": {
-    "title": "I offer the following services:",
+    "title": "Here are some things I can do for you:",
     "list": [
-      "Custom Web Application Development",
-      "Generative AI & Chatbot Integration",
-      "UI/UX Design with Neumorphism",
-      "Cloud Infrastructure & Deployment"
+      "Custom Web Application Design",
+      "Generative AI & Chatbot Friends",
+      "Cute & Bubbly UI/UX Design",
+      "Cloud Magic & Deployment"
     ]
   },
   "contact": {
-    "title": "You can reach me here:",
-    "info": "Email: contact@gardea.ai\nLinkedIn: linkedin.com/in/gardea-ai"
+    "title": "Let's be friends! You can find me here:",
+    "info": "Email: hello@gardea.ai\nLinkedIn: linkedin.com/in/gardea-ai"
   },
-  "general_question_prompt": "Of course. What would you like to know?",
-  "thinking": "Thinking...",
-  "input_placeholder": "Type your message...",
+  "general_question_prompt": "Of course! What's on your mind?",
+  "thinking": "Thinking... just a sec! 💭",
+  "input_placeholder": "Type something cute...",
   "language_selector_label": "Language"
 }

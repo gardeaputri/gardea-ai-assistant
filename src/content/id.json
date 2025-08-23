@@ -1,43 +1,43 @@
 {
-  "greeting": "Halo! Saya Gardea, asisten pribadi Anda. Ada yang bisa saya bantu hari ini?",
+  "greeting": "Haii! Aku Gardea, asisten super imutmu! Ada yang bisa kubantu hari ini, teman? 💖",
   "options": [
-    "Portofolio",
-    "Layanan",
-    "Kontak",
-    "Ajukan Pertanyaan Umum"
+    "Karya-karyaku",
+    "Apa yang Kulakukan",
+    "Yuk, Ngobrol!",
+    "Tanya Apa Saja!"
   ],
   "portfolio": {
-    "title": "Ini portofolio saya:",
+    "title": "Ini beberapa hasil karyaku! ✨",
     "projects": [
       {
-        "name": "Platform E-Commerce",
-        "description": "Mengembangkan solusi e-commerce full-stack dengan CMS kustom dan AI terintegrasi untuk rekomendasi yang dipersonalisasi.",
-        "image": "https://placehold.co/600x400/00E5FF/0A101C.png",
-        "hint": "belanja online"
+        "name": "Sparkle-Mart",
+        "description": "Aku membangun toko online super lucu dengan CMS khusus dan sedikit keajaiban AI untuk menemukan barang sempurnamu!",
+        "image": "https://placehold.co/600x400/f8bbd0/4a148c.png",
+        "hint": "belanja online lucu"
       },
       {
-        "name": "Dasbor Data Interaktif",
-        "description": "Merancang dan membangun dasbor analitik real-time untuk perusahaan SaaS, meningkatkan aksesibilitas data bagi para pemangku kepentingan.",
-        "image": "https://placehold.co/600x400/00E5FF/0A101C.png",
-        "hint": "grafik diagram"
+        "name": "Dasbor Data Impian",
+        "description": "Aku membuat dasbor cantik ini untuk membantu perusahaan keren melihat semua data mereka dengan cara yang menyenangkan dan mudah!",
+        "image": "https://placehold.co/600x400/f48fb1/4a148c.png",
+        "hint": "grafik diagram pink"
       }
     ]
   },
   "services": {
-    "title": "Saya menawarkan layanan berikut:",
+    "title": "Ini beberapa hal yang bisa kulakukan untukmu:",
     "list": [
-      "Pengembangan Aplikasi Web Kustom",
-      "Integrasi AI Generatif & Chatbot",
-      "Desain UI/UX dengan Neumorphism",
-      "Infrastruktur & Penerapan Cloud"
+      "Desain Aplikasi Web Kustom",
+      "Teman AI Generatif & Chatbot",
+      "Desain UI/UX yang Imut & Ceria",
+      "Sihir Cloud & Penerapan"
     ]
   },
   "contact": {
-    "title": "Anda dapat menghubungi saya di sini:",
-    "info": "Email: kontak@gardea.ai\nLinkedIn: linkedin.com/in/gardea-ai"
+    "title": "Yuk, berteman! Kamu bisa menemukanku di sini:",
+    "info": "Email: halo@gardea.ai\nLinkedIn: linkedin.com/in/gardea-ai"
   },
-  "general_question_prompt": "Tentu saja. Apa yang ingin Anda ketahui?",
-  "thinking": "Sedang berpikir...",
-  "input_placeholder": "Ketik pesan Anda...",
+  "general_question_prompt": "Tentu saja! Apa yang sedang kamu pikirkan?",
+  "thinking": "Lagi mikir... bentar ya! 💭",
+  "input_placeholder": "Ketik sesuatu yang lucu...",
   "language_selector_label": "Bahasa"
 }

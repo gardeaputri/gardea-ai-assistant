@@ -1,43 +1,43 @@
 {
-  "greeting": "Wilujeng! Abdi Gardea, asisten pribadi anjeun. Tiasa abdi ngabantosan dinten ieu?",
+  "greeting": "Haii! Abdi Gardea, asisten anjeun nu lucu pisan! Tiasa abdi ngabantosan dinten ieu, rerencangan? 💖",
   "options": [
-    "Portofolio",
-    "Layanan",
-    "Kontak",
-    "Tanyakeun Patarosan Umum"
+    "Karya Abdi",
+    "Anu Dikerjakeun",
+    "Hayu Urang Ngobrol!",
+    "Tanyakeun Naon Wae!"
   ],
   "portfolio": {
-    "title": "Ieu portofolio abdi:",
+    "title": "Ieu sababaraha karya abdi! ✨",
     "projects": [
       {
-        "name": "Platform E-Commerce",
-        "description": "Ngembangkeun solusi e-commerce full-stack sareng CMS khusus sareng AI terintegrasi pikeun rékomendasi pribadi.",
-        "image": "https://placehold.co/600x400/00E5FF/0A101C.png",
-        "hint": "balanja online"
+        "name": "Sparkle-Mart",
+        "description": "Abdi ngadamel toko online anu lucu pisan nganggo CMS khusus sareng sihir AI sakedik kanggo milarian barang anu sampurna!",
+        "image": "https://placehold.co/600x400/f8bbd0/4a148c.png",
+        "hint": "balanja online lucu"
       },
       {
-        "name": "Dasbor Data Interaktif",
-        "description": "Ngararancang sareng ngawangun dasbor analitik real-time pikeun perusahaan SaaS, ningkatkeun aksésibilitas data pikeun pamangku kapentingan.",
-        "image": "https://placehold.co/600x400/00E5FF/0A101C.png",
-        "hint": "grafik diagram"
+        "name": "Dasbor Data Impian",
+        "description": "Abdi ngadamel dasbor anu saé ieu kanggo ngabantosan perusahaan ningali sadaya data maranéhanana kalayan cara anu pikaresepeun sareng gampang!",
+        "image": "https://placehold.co/600x400/f48fb1/4a148c.png",
+        "hint": "grafik diagram pink"
       }
     ]
   },
   "services": {
-    "title": "Abdi nawiskeun jasa ieu:",
+    "title": "Ieu sababaraha hal anu tiasa dilakukeun ku abdi:",
     "list": [
-      "Pamekaran Aplikasi Wéb Adat",
-      "Integrasi AI Generatif & Chatbot",
-      "Desain UI/UX kalayan Neumorphism",
-      "Infrastruktur & Panyebaran Cloud"
+      "Desain Aplikasi Wéb Adat",
+      "Rerencangan AI Generatif & Chatbot",
+      "Desain UI/UX Anu Lucu & Ceria",
+      "Sihir Cloud & Panyebaran"
     ]
   },
   "contact": {
-    "title": "Anjeun tiasa ngahubungi abdi di dieu:",
-    "info": "Email: kontak@gardea.ai\nLinkedIn: linkedin.com/in/gardea-ai"
+    "title": "Hayu urang sosobatan! Anjeun tiasa mendakan abdi di dieu:",
+    "info": "Email: halo@gardea.ai\nLinkedIn: linkedin.com/in/gardea-ai"
   },
-  "general_question_prompt": "Tangtos. Naon anu anjeun hoyong terang?",
-  "thinking": "Nuju mikir...",
-  "input_placeholder": "Ketik pesen anjeun...",
+  "general_question_prompt": "Tangtos! Naon anu nuju anjeun pikirkeun?",
+  "thinking": "Nuju mikir... sakedap nya! 💭",
+  "input_placeholder": "Ketik hal anu lucu...",
   "language_selector_label": "Basa"
 }
