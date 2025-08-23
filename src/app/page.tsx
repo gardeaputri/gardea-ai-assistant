@@ -45,30 +45,30 @@ export default function Home() {
   ];
 
   return (
-    <main className="relative flex min-h-screen flex-col items-center bg-background p-4 space-y-4">
+    <main className="relative flex min-h-screen flex-col items-center bg-background p-4 md:p-8 space-y-4">
       <LanguageSelector />
       {/* Header Section */}
-      <div className="flex flex-col items-center text-center">
-        <Avatar className="h-24 w-24 mb-4 border-4 border-primary/20 shadow-lg">
+      <div className="flex flex-col items-center text-center w-full">
+        <Avatar className="h-20 w-20 md:h-24 md:w-24 mb-4 border-4 border-primary/20 shadow-lg">
           <AvatarImage src="https://media.licdn.com/dms/image/v2/D5603AQECHZq6Da__Sw/profile-displayphoto-shrink_800_800/B56ZQ6kia.HQAc-/0/1736149444811?e=1758758400&v=beta&t=o5JMgNJB3e7MGSnbzmLf9N8pVdlvfHk3IsHaLZAdkik" alt="Gardea" />
           <AvatarFallback className="bg-primary text-primary-foreground">
             <Heart size={48} className="animate-heartbeat" />
           </AvatarFallback>
         </Avatar>
         <div className="flex items-center justify-center gap-2 mb-4">
-            <h1 className="text-3xl font-headline font-bold text-primary">
+            <h1 className="text-2xl md:text-3xl font-headline font-bold text-primary">
                 Gardea AI Assistant
             </h1>
-            <Bot className="h-8 w-8 text-primary animate-float" />
+            <Bot className="h-7 w-7 md:h-8 md:w-8 text-primary animate-float" />
         </div>
         
         {/* Menu Section */}
-        <div className="flex flex-wrap justify-center gap-4 mb-4">
+        <div className="flex flex-wrap justify-center gap-2 md:gap-4 mb-4">
           {menuItems.map((item: string, index: number) => (
             <Button
               key={index}
               variant="outline"
-              className="text-primary/70 border-border hover:bg-accent transition-all text-base px-6 py-3 font-semibold rounded-md"
+              className="text-primary/20 border-border hover:bg-accent transition-all text-sm md:text-base px-4 py-2 md:px-6 md:py-3 font-semibold rounded-md"
               onClick={() => handleMenuClick(item)}
             >
               {icons[index]}
@@ -79,32 +79,34 @@ export default function Home() {
       </div>
       
       {/* ChatUI Section */}
-      <div className="w-full h-full flex-grow">
+      <div className="w-full h-full flex-grow max-w-4xl">
         <ChatUI />
       </div>
 
        {/* Social Icons */}
        <div className="flex justify-center items-center gap-4 mt-4">
           <Link href="#" passHref>
-            <Button variant="outline" size="icon" className="rounded-full w-12 h-12 bg-card hover:bg-accent border">
-              <WhatsAppIcon className="h-6 w-6 text-primary" />
+            <Button variant="outline" size="icon" className="rounded-full w-10 h-10 md:w-12 md:h-12 bg-card hover:bg-accent border">
+              <WhatsAppIcon className="h-5 w-5 md:h-6 md:w-6 text-primary" />
             </Button>
           </Link>
           <Link href="#" passHref>
-            <Button variant="outline" size="icon" className="rounded-full w-12 h-12 bg-card hover:bg-accent border">
-              <Linkedin className="h-6 w-6 text-primary" />
+            <Button variant="outline" size="icon" className="rounded-full w-10 h-10 md:w-12 md:h-12 bg-card hover:bg-accent border">
+              <Linkedin className="h-5 w-5 md:h-6 md:w-6 text-primary" />
             </Button>
           </Link>
           <Link href="#" passHref>
-            <Button variant="outline" size="icon" className="rounded-full w-12 h-12 bg-card hover:bg-accent border">
-              <Github className="h-6 w-6 text-primary" />
+            <Button variant="outline" size="icon" className="rounded-full w-10 h-10 md:w-12 md:h-12 bg-card hover:bg-accent border">
+              <Github className="h-5 w-5 md:h-6 md:w-6 text-primary" />
             </Button>
           </Link>
         </div>
         {/* Copyright */}
-        <p className="text-sm text-muted-foreground mt-4 flex items-center gap-1.5">
+        <p className="text-xs md:text-sm text-muted-foreground mt-4 flex items-center gap-1.5">
             Made with <Heart className="w-4 h-4 text-primary animate-heartbeat" /> by <span className="font-bold text-foreground">gardeaputri</span>
         </p>
     </main>
   );
 }
+
+    
