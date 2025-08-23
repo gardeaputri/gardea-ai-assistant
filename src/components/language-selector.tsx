@@ -13,7 +13,7 @@ import { Languages } from "lucide-react";
 import type { Language } from "@/types";
 
 export function LanguageSelector() {
-  const { language, setLanguage, t } = useLanguage();
+  const { language, setLanguage } = useLanguage();
 
   return (
     <div className="absolute top-2 right-2 md:top-4 md:right-4 z-10">
@@ -21,9 +21,8 @@ export function LanguageSelector() {
         value={language}
         onValueChange={(value) => setLanguage(value as Language)}
       >
-        <SelectTrigger className="w-[140px] md:w-[180px] bg-card border h-9 md:h-10">
-          <Languages className="mr-2 h-4 w-4" />
-          <SelectValue placeholder={t("language_selector_label")} />
+        <SelectTrigger className="w-10 h-10 md:w-12 md:h-12 p-0 flex items-center justify-center bg-card border rounded-full">
+          <Languages className="h-5 w-5 md:h-6 md:w-6 text-primary" />
         </SelectTrigger>
         <SelectContent className="bg-popover backdrop-blur-md">
           <SelectItem value="en">English</SelectItem>
