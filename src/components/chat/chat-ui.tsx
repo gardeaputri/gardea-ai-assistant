@@ -127,11 +127,15 @@ export function ChatUI() {
         <div className="px-4">
           {messages.map((message, index) =>
             message.sender === "options" ? (
-              <div key={message.id} className="flex flex-wrap gap-2 my-4 justify-start animate-in fade-in-50 slide-in-from-bottom-4 duration-500">
+              <div key={message.id} className="grid grid-cols-2 gap-4 my-4 animate-in fade-in-50 slide-in-from-bottom-4 duration-500">
                 {t("options").map((option: string) => (
-                  <Button key={option} variant="outline" className="bg-secondary/80 border-primary/50 text-primary hover:bg-primary hover:text-primary-foreground shadow-md hover:shadow-lg transition-all" onClick={() => handleOptionClick(option)}>
+                  <div
+                    key={option}
+                    className="p-4 rounded-lg border-2 border-primary/30 bg-secondary/50 cursor-pointer hover:bg-primary/20 hover:border-primary/50 transition-all text-center font-headline text-primary/80"
+                    onClick={() => handleOptionClick(option)}
+                  >
                     {option}
-                  </Button>
+                  </div>
                 ))}
               </div>
             ) : (
