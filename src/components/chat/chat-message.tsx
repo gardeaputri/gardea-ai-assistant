@@ -17,7 +17,7 @@ export function ChatMessage({ message }: { message: Message }) {
       )}
     >
       {isBot && (
-        <Avatar className="h-8 w-8 border-2 border-primary/50 shadow-lg shadow-primary/20">
+        <Avatar className="h-8 w-8 border-2 border-primary/20 shadow-sm">
            <AvatarImage src="https://media.licdn.com/dms/image/v2/D5603AQECHZq6Da__Sw/profile-displayphoto-shrink_800_800/B56ZQ6kia.HQAc-/0/1736149444811?e=1758758400&v=beta&t=o5JMgNJB3e7MGSnbzmLf9N8pVdlvfHk3IsHaLZAdkik" alt="Gardea" />
           <AvatarFallback className="bg-primary text-primary-foreground">
             <Heart size={18} />
@@ -26,10 +26,10 @@ export function ChatMessage({ message }: { message: Message }) {
       )}
       <div
         className={cn(
-          "max-w-sm md:max-w-md lg:max-w-lg rounded-xl p-4 text-sm font-body border shadow-md",
+          "max-w-sm md:max-w-md lg:max-w-lg rounded-xl p-4 text-sm font-body border shadow-sm",
           {
-            "bg-secondary/80 border-primary/20 rounded-bl-none text-foreground": isBot,
-            "bg-primary/90 text-primary-foreground border-primary/30 rounded-br-none": !isBot,
+            "bg-secondary rounded-bl-none text-secondary-foreground": isBot,
+            "bg-primary text-primary-foreground rounded-br-none": !isBot,
           }
         )}
       >
@@ -38,7 +38,7 @@ export function ChatMessage({ message }: { message: Message }) {
         </div>
       </div>
        {!isBot && (
-        <Avatar className="h-8 w-8 border-2 border-primary/70">
+        <Avatar className="h-8 w-8 border-2 border-primary/50">
           <AvatarImage src="https://placehold.co/40x40/fce4ec/880e4f.png" alt="User" data-ai-hint="user avatar" />
           <AvatarFallback>U</AvatarFallback>
         </Avatar>

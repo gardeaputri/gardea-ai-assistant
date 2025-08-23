@@ -38,12 +38,12 @@ export function ChatUI() {
             <h3 className="font-headline text-lg text-primary">{t("portfolio", "title")}</h3>
             <div className="grid grid-cols-1 gap-4">
               {t("portfolio", "projects").map((p: Project, i: number) => (
-                <Card key={i} className="bg-card/80 border-primary/20">
+                <Card key={i} className="bg-card border">
                   <CardHeader>
                     <CardTitle className="font-headline text-base text-primary/90">{p.name}</CardTitle>
                   </CardHeader>
                   <CardContent>
-                    {p.image && <Image src={p.image} alt={p.name} width={300} height={200} className="rounded-md mb-2 border border-primary/10" data-ai-hint={p.hint} />}
+                    {p.image && <Image src={p.image} alt={p.name} width={300} height={200} className="rounded-md mb-2 border" data-ai-hint={p.hint} />}
                     <p>{p.description}</p>
                   </CardContent>
                 </Card>
@@ -93,7 +93,7 @@ export function ChatUI() {
                     key={option}
                     variant="outline"
                     size="sm"
-                    className="bg-primary/10 hover:bg-primary/20"
+                    className="bg-card hover:bg-accent"
                     onClick={() => handleOptionClick(option)}
                   >
                     {option}
@@ -140,9 +140,9 @@ export function ChatUI() {
   };
 
   return (
-    <div className="relative w-full h-full max-w-4xl mx-auto flex flex-col bg-background/80 backdrop-blur-sm border border-primary/10 rounded-2xl shadow-2xl shadow-primary/10">
+    <div className="relative w-full h-full max-w-4xl mx-auto flex flex-col bg-card border rounded-2xl shadow-lg">
        
-      <ScrollArea className="flex-grow w-full rounded-lg border-primary/10 bg-white/50 p-4" ref={scrollAreaRef}>
+      <ScrollArea className="flex-grow w-full rounded-lg bg-background p-4" ref={scrollAreaRef}>
         <div className="px-4">
           {messages.map((message) =>
              <ChatMessage key={message.id} message={message} />
@@ -158,13 +158,13 @@ export function ChatUI() {
           )}
         </div>
       </ScrollArea>
-      <form onSubmit={handleSubmit} className="mt-4 p-4 border-t border-primary/10">
+      <form onSubmit={handleSubmit} className="mt-4 p-4 border-t">
         <div className="relative">
           <Input
             value={input}
             onChange={(e) => setInput(e.target.value)}
             placeholder={t("input_placeholder")}
-            className="h-12 pr-12 rounded-lg bg-white/90 border-primary/20 text-base focus:ring-primary focus:ring-2 shadow-inner"
+            className="h-12 pr-12 rounded-lg bg-background border text-base focus:ring-primary focus:ring-2 shadow-inner"
             disabled={isLoading}
           />
           <Button

@@ -49,7 +49,7 @@ export default function Home() {
       <LanguageSelector />
       {/* Header Section */}
       <div className="flex flex-col items-center text-center">
-        <Avatar className="h-24 w-24 mb-4 border-4 border-primary/50 shadow-lg shadow-primary/20">
+        <Avatar className="h-24 w-24 mb-4 border-4 border-primary/20 shadow-lg">
           <AvatarImage src="https://media.licdn.com/dms/image/v2/D5603AQECHZq6Da__Sw/profile-displayphoto-shrink_800_800/B56ZQ6kia.HQAc-/0/1736149444811?e=1758758400&v=beta&t=o5JMgNJB3e7MGSnbzmLf9N8pVdlvfHk3IsHaLZAdkik" alt="Gardea" />
           <AvatarFallback className="bg-primary text-primary-foreground">
             <Heart size={48} />
@@ -62,7 +62,7 @@ export default function Home() {
             <Button
               key={index}
               variant="outline"
-              className="rounded-md shadow-md hover:shadow-lg hover:bg-primary/10 transition-all text-base px-6 py-3 font-semibold"
+              className="rounded-md shadow-md hover:shadow-lg hover:bg-accent transition-all text-base px-6 py-3 font-semibold"
               onClick={() => handleMenuClick(item)}
             >
               {icons[index]}
@@ -80,24 +80,24 @@ export default function Home() {
        {/* Social Icons */}
        <div className="flex justify-center items-center gap-4 mt-4">
           <Link href="#" passHref>
-            <Button variant="outline" size="icon" className="rounded-full w-12 h-12 bg-primary/10 hover:bg-primary/20 border-primary/20">
+            <Button variant="outline" size="icon" className="rounded-full w-12 h-12 bg-card hover:bg-accent border">
               <WhatsAppIcon className="h-6 w-6 text-primary" />
             </Button>
           </Link>
           <Link href="#" passHref>
-            <Button variant="outline" size="icon" className="rounded-full w-12 h-12 bg-primary/10 hover:bg-primary/20 border-primary/20">
+            <Button variant="outline" size="icon" className="rounded-full w-12 h-12 bg-card hover:bg-accent border">
               <Linkedin className="h-6 w-6 text-primary" />
             </Button>
           </Link>
           <Link href="#" passHref>
-            <Button variant="outline" size="icon" className="rounded-full w-12 h-12 bg-primary/10 hover:bg-primary/20 border-primary/20">
+            <Button variant="outline" size="icon" className="rounded-full w-12 h-12 bg-card hover:bg-accent border">
               <Github className="h-6 w-6 text-primary" />
             </Button>
           </Link>
         </div>
         {/* Copyright */}
         <p className="text-sm text-muted-foreground mt-4 flex items-center gap-1.5">
-            Made with <Heart className="w-4 h-4 text-primary" /> by <span className="font-semibold">gardeaputri</span>
+            Made with <Heart className="w-4 h-4 text-primary" /> by <span className="font-semibold text-foreground">gardeaputri</span>
         </p>
     </main>
   );
