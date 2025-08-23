@@ -1,3 +1,4 @@
+
 {
   "greeting": "Hii! I'm Gardea, your super cute assistant! How can I help you today, friend? 💖",
   "options": [
@@ -39,5 +40,12 @@
   "general_question_prompt": "Of course! What's on your mind?",
   "thinking": "Thinking... just a sec! 💭",
   "input_placeholder": "Type something cute...",
-  "language_selector_label": "Language"
+  "language_selector_label": "Language",
+  "menu": [
+    "About Gardea",
+    "Gardea's Website",
+    "Gardea's Services",
+    "Gardea's Portfolio",
+    "Contact Gardea"
+  ]
 }

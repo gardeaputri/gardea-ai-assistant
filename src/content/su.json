@@ -1,3 +1,4 @@
+
 {
   "greeting": "Haii! Abdi Gardea, asisten anjeun nu lucu pisan! Tiasa abdi ngabantosan dinten ieu, rerencangan? 💖",
   "options": [
@@ -39,5 +40,12 @@
   "general_question_prompt": "Tangtos! Naon anu nuju anjeun pikirkeun?",
   "thinking": "Nuju mikir... sakedap nya! 💭",
   "input_placeholder": "Ketik hal anu lucu...",
-  "language_selector_label": "Basa"
+  "language_selector_label": "Basa",
+  "menu": [
+    "Ngeunaan Gardea",
+    "Website Gardea",
+    "Layanan Gardea",
+    "Portfolio Gardea",
+    "Kontak Gardea"
+  ]
 }

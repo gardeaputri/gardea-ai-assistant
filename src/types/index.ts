@@ -34,4 +34,5 @@ export interface Content {
   thinking: string;
   input_placeholder: string;
   language_selector_label: string;
+  menu: string[];
 }

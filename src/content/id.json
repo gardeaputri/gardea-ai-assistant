@@ -1,3 +1,4 @@
+
 {
   "greeting": "Haii! Aku Gardea, asisten super imutmu! Ada yang bisa kubantu hari ini, teman? 💖",
   "options": [
@@ -39,5 +40,12 @@
   "general_question_prompt": "Tentu saja! Apa yang sedang kamu pikirkan?",
   "thinking": "Lagi mikir... bentar ya! 💭",
   "input_placeholder": "Ketik sesuatu yang lucu...",
-  "language_selector_label": "Bahasa"
+  "language_selector_label": "Bahasa",
+  "menu": [
+    "Tentang Gardea",
+    "Website Gardea",
+    "Layanan Gardea",
+    "Portfolio Gardea",
+    "Hubungi Gardea"
+  ]
 }
