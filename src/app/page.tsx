@@ -68,7 +68,7 @@ export default function Home() {
             <Button
               key={index}
               variant="outline"
-              className="rounded-none shadow-md hover:shadow-lg hover:bg-accent transition-all text-base px-6 py-3 font-semibold"
+              className="rounded-none border-primary hover:bg-accent transition-all text-base px-6 py-3 font-semibold"
               onClick={() => handleMenuClick(item)}
             >
               {icons[index]}
@@ -103,7 +103,7 @@ export default function Home() {
         </div>
         {/* Copyright */}
         <p className="text-sm text-muted-foreground mt-4 flex items-center gap-1.5">
-            Made with <Heart className="w-4 h-4 text-primary animate-heartbeat" /> by <span className="font-semibold text-foreground">gardeaputri</span>
+            Made with <Heart className="w-4 h-4 text-primary animate-heartbeat" /> by <span className="font-bold text-foreground">gardeaputri</span>
         </p>
     </main>
   );
