@@ -112,7 +112,7 @@ export default function Home() {
        {/* Social Icons & Copyright */}
        <footer className="flex-shrink-0 pt-2 md:pt-4">
           <div className="flex justify-center items-center gap-3 md:gap-4">
-              <Link href="https://wa.me/6289602720215" target="_blank" rel="noopener noreferrer" passHref>
+              <Link href="https://wa.me/6281381614475" target="_blank" rel="noopener noreferrer" passHref>
                 <Button variant="outline" size="icon" className="rounded-full w-10 h-10 md:w-12 md:h-12 bg-card hover:bg-accent border">
                   <WhatsAppIcon className="h-5 w-5 md:h-6 md:w-6 text-primary" />
                 </Button>
