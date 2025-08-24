@@ -145,7 +145,7 @@ export function ChatUI() {
   };
 
   return (
-    <div className="relative w-full h-full max-w-4xl mx-auto flex flex-col bg-card border rounded-2xl shadow-lg">
+    <div className="relative w-full h-full max-w-4xl mx-auto flex flex-col bg-card border rounded-2xl shadow-lg flex-grow">
        
       <ScrollArea className="flex-grow w-full rounded-lg bg-background" ref={scrollAreaRef}>
         <div className="p-4">
@@ -185,3 +185,5 @@ export function ChatUI() {
     </div>
   );
 }
+
+    

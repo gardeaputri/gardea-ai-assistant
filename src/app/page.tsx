@@ -48,7 +48,7 @@ export default function Home() {
   ]
 
   return (
-    <main className="relative flex h-[100svh] flex-col items-center bg-background p-2 md:p-4">
+    <main className="relative flex flex-col items-center bg-background p-2 md:p-4 min-h-[100svh]">
       <LanguageSelector />
       {/* Header Section */}
       <header className="flex flex-col items-center text-center w-full flex-shrink-0 mb-2 md:mb-4">
@@ -105,7 +105,7 @@ export default function Home() {
       </header>
       
       {/* ChatUI Section */}
-      <div className="w-full flex-grow max-w-4xl min-h-0">
+      <div className="w-full flex-grow flex flex-col max-w-4xl min-h-0">
         <ChatUI />
       </div>
 
@@ -135,3 +135,5 @@ export default function Home() {
     </main>
   );
 }
+
+    
