@@ -129,7 +129,7 @@ export default function Home() {
               </Link>
           </div>
           <p className="text-xs md:text-sm text-muted-foreground mt-2 md:mt-4 flex items-center justify-center gap-1.5">
-              Made with <Heart className="w-4 h-4 text-primary animate-heartbeat" /> by <span className="font-bold text-foreground">gardeaputri</span>
+              Made with <Heart className="w-4 h-4 text-primary animate-heartbeat" /> by <span className="font-bold text-primary">gardeaputri</span>
           </p>
        </footer>
     </main>
