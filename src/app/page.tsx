@@ -60,7 +60,7 @@ export default function Home() {
         </Avatar>
         <div className="flex flex-col items-center justify-center gap-1 mb-2 md:mb-3">
             <Bot className="h-7 w-7 text-primary animate-float md:h-8 md:w-8" />
-            <h1 className="text-4xl font-headline font-bold text-primary md:text-5xl">
+            <h1 className="text-3xl font-headline font-bold text-primary md:text-4xl">
                 Gardea AI Assistant
             </h1>
         </div>
@@ -135,5 +135,3 @@ export default function Home() {
     </main>
   );
 }
-
-    
