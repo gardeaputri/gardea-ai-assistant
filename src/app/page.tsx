@@ -60,7 +60,7 @@ export default function Home() {
         </Avatar>
         <div className="flex flex-col items-center justify-center gap-1 mb-2 md:mb-3">
             <Bot className="h-6 w-6 text-primary animate-float md:h-7 md:w-7" />
-            <h1 className="text-2xl font-headline font-bold text-primary md:text-3xl">
+            <h1 className="text-3xl font-headline font-bold text-primary md:text-4xl">
                 Gardea AI Assistant
             </h1>
         </div>
@@ -112,17 +112,17 @@ export default function Home() {
        {/* Social Icons & Copyright */}
        <footer className="flex-shrink-0 pt-2 md:pt-4">
           <div className="flex justify-center items-center gap-3 md:gap-4">
-              <Link href="#" passHref>
+              <Link href="https://wa.me/6289602720215" target="_blank" rel="noopener noreferrer" passHref>
                 <Button variant="outline" size="icon" className="rounded-full w-10 h-10 md:w-12 md:h-12 bg-card hover:bg-accent border">
                   <WhatsAppIcon className="h-5 w-5 md:h-6 md:w-6 text-primary" />
                 </Button>
               </Link>
-              <Link href="#" passHref>
+              <Link href="https://www.linkedin.com/in/gardeaputri" target="_blank" rel="noopener noreferrer" passHref>
                 <Button variant="outline" size="icon" className="rounded-full w-10 h-10 md:w-12 md:h-12 bg-card hover:bg-accent border">
                   <Linkedin className="h-5 w-5 md:h-6 md:w-6 text-primary" />
                 </Button>
               </Link>
-              <Link href="#" passHref>
+              <Link href="https://github.com/gardeaputri" target="_blank" rel="noopener noreferrer" passHref>
                 <Button variant="outline" size="icon" className="rounded-full w-10 h-10 md:w-12 md:h-12 bg-card hover:bg-accent border">
                   <Github className="h-5 w-5 md:h-6 md:w-6 text-primary" />
                 </Button>
