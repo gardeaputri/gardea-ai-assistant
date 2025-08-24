@@ -31,12 +31,6 @@ const WhatsAppIcon = (props: React.SVGProps<SVGSVGElement>) => (
 export default function Home() {
   const { t } = useLanguage();
 
-  const handleMenuClick = (option: string) => {
-    // This function can be used to handle navigation later.
-    // For now, it does nothing as requested.
-    console.log("Menu item clicked:", option);
-  };
-
   const menuItems = t("menu") || [];
 
   const icons = [
@@ -45,6 +39,13 @@ export default function Home() {
     <ShoppingBag key="affiliate" className="mr-2 text-primary/80" />,
     <Sparkles key="services" className="mr-2 text-primary/80" />,
   ];
+
+  const menuLinks = [
+    "https://web.gardeaputri.id",
+    "https://lynk.id/gardeaputri.id",
+    "https://affiliate.gardeaputri.id",
+    "https://services.gardeaputri.id",
+  ]
 
   return (
     <main className="relative flex h-[100svh] flex-col items-center bg-background p-2 md:p-4">
@@ -73,10 +74,12 @@ export default function Home() {
                     key={index}
                     variant="outline"
                     className="w-full rounded-md border-muted-foreground/50 text-accent-foreground hover:bg-accent/50 transition-all text-xs md:text-sm px-2 py-2 font-semibold"
-                    onClick={() => handleMenuClick(item)}
+                    asChild
                     >
-                    {icons[index]}
-                    {item}
+                     <Link href={menuLinks[index]} target="_blank" rel="noopener noreferrer">
+                        {icons[index]}
+                        {item}
+                     </Link>
                     </Button>
                 ))}
             </div>
@@ -88,10 +91,12 @@ export default function Home() {
                     key={index + 2}
                     variant="outline"
                     className="w-full rounded-md border-muted-foreground/50 text-accent-foreground hover:bg-accent/50 transition-all text-xs md:text-sm px-2 py-2 font-semibold"
-                    onClick={() => handleMenuClick(item)}
+                    asChild
                     >
-                    {icons[index + 2]}
-                    {item}
+                    <Link href={menuLinks[index+2]} target="_blank" rel="noopener noreferrer">
+                      {icons[index + 2]}
+                      {item}
+                    </Link>
                     </Button>
                 ))}
             </div>
