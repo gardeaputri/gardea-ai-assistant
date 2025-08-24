@@ -52,15 +52,15 @@ export default function Home() {
       <LanguageSelector />
       {/* Header Section */}
       <header className="flex flex-col items-center text-center w-full flex-shrink-0 mb-2 md:mb-4">
-        <Avatar className="h-14 w-14 mb-2 border-4 border-primary/20 shadow-lg md:h-20 md:w-20 md:mb-3">
+        <Avatar className="h-20 w-20 mb-2 border-4 border-primary/20 shadow-lg md:h-24 md:w-24 md:mb-3">
           <AvatarImage src="https://media.licdn.com/dms/image/v2/D5603AQECHZq6Da__Sw/profile-displayphoto-shrink_800_800/B56ZQ6kia.HQAc-/0/1736149444811?e=1758758400&v=beta&t=o5JMgNJB3e7MGSnbzmLf9N8pVdlvfHk3IsHaLZAdkik" alt="Gardea" />
           <AvatarFallback className="bg-primary text-primary-foreground">
             <Heart size={32} className="animate-heartbeat" />
           </AvatarFallback>
         </Avatar>
         <div className="flex flex-col items-center justify-center gap-1 mb-2 md:mb-3">
-            <Bot className="h-6 w-6 text-primary animate-float md:h-7 md:w-7" />
-            <h1 className="text-3xl font-headline font-bold text-primary md:text-4xl">
+            <Bot className="h-7 w-7 text-primary animate-float md:h-8 md:w-8" />
+            <h1 className="text-4xl font-headline font-bold text-primary md:text-5xl">
                 Gardea AI Assistant
             </h1>
         </div>
