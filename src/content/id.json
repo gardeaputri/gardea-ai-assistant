@@ -2,10 +2,10 @@
 {
   "greeting": "Hai! Aku asisten AI pribadi Gardea. Senang bertemu denganmu! Kamu bisa tanya apa saja atau sekadar ngobrol. Ada yang bisa kubantu hari ini? 😊",
   "options": [
+    "Siapa Gardea?",
+    "Apa yang kulakukan",
     "Karya-karyaku",
-    "Apa yang Kulakukan",
-    "Yuk, Ngobrol!",
-    "Tanya Apa Saja!"
+    "Tanya apa saja"
   ],
   "portfolio": {
     "title": "Ini beberapa hasil karyaku! ✨",

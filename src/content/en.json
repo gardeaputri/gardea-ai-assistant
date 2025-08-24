@@ -2,10 +2,10 @@
 {
   "greeting": "Hi! I'm Gardea's personal AI assistant. It's a pleasure to meet you! You can ask me anything or just chat. What can I help you with today? 😊",
   "options": [
-    "My Creations",
-    "What I Do",
-    "Let's Chat!",
-    "Ask Me Anything!"
+    "Who is Gardea?",
+    "What I do",
+    "My creations",
+    "Ask me anything"
   ],
   "portfolio": {
     "title": "Here are some of my creations! ✨",

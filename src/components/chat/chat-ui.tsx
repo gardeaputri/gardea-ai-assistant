@@ -29,10 +29,11 @@ export function ChatUI() {
     setShowOptions(false); // Hide options after one is clicked
     setIsLoading(true);
 
-    setTimeout(() => {
+    setTimeout(async () => {
       let botResponse: Message = { id: `${Date.now()}-bot`, sender: "bot", text: "..." };
       
-      if (option === t("options")[0]) { // Portfolio
+      const options = t("options") || [];
+      if (option === options[2]) { // My creations
         botResponse.text = (
           <div className="space-y-4">
             <h3 className="font-headline text-lg text-primary">{t("portfolio", "title")}</h3>
@@ -51,7 +52,7 @@ export function ChatUI() {
             </div>
           </div>
         );
-      } else if (option === t("options")[1]) { // Services
+      } else if (option === options[1]) { // What I do
         botResponse.text = (
           <div>
             <h3 className="font-headline text-lg text-primary">{t("services", "title")}</h3>
@@ -60,14 +61,15 @@ export function ChatUI() {
             </ul>
           </div>
         );
-      } else if (option === t("options")[2]) { // Contact
-        botResponse.text = (
-            <div>
-              <h3 className="font-headline text-lg text-primary">{t("contact", "title")}</h3>
-              <p className="whitespace-pre-wrap mt-2">{t("contact", "info")}</p>
-            </div>
-        );
-      } else if (option === t("options")[3]) { // Ask a General Question
+      } else if (option === options[0]) { // Who is Gardea?
+          const question = language === 'id' ? 'Siapa Gardea?' : (language === 'su' ? 'Saha Gardea?' : 'Who is Gardea?');
+          try {
+            const response = await answerGeneralQuestion({ question });
+            botResponse.text = response.answer;
+          } catch (error) {
+            botResponse.text = "Sorry, I couldn't fetch that information right now.";
+          }
+      } else if (option === options[3]) { // Ask me anything
          botResponse.text = t("general_question_prompt");
       }
       
